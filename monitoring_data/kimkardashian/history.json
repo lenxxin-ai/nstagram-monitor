@@ -1,0 +1,501 @@
+[
+  {
+    "timestamp": "2026-01-21T12:24:51.539849+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353809602,
+      "following": 355,
+      "posts": 6578,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGbDg_iVa6OmMhTy379xLXAPYxSiDN7xmFY1uEDwonfAo2LTQeocAU_DEFlaU9vZ3Q&_nc_ohc=QgimBkcuUvAQ7kNvwFYUyhY&_nc_gid=GhGmxR-sw_roZYGjZfHjyw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpdY6455UrhShIUsqFy09avHXozIzZ_Y1cVbFIbrJC2Sg&oe=6976961E&_nc_sid=8b3546",
+      "last_updated": "2026-01-21T12:24:51.539849+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {}
+  },
+  {
+    "timestamp": "2026-01-22T06:19:52.994054+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353808318,
+      "following": 355,
+      "posts": 6578,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHbQ14yTNTv9fCr4EabHouYBn49tyemaB6CtevB3md9qb7lUZCop-fhPxgn4st6RnM&_nc_ohc=QgimBkcuUvAQ7kNvwHka5Ar&_nc_gid=I-ClD8M5GaBi3ULADH0p1A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpRlmeQV__s7JtRd1VN37UgwK3pIvd4IbQqeHVHn5RsYg&oe=6977AF5E&_nc_sid=8b3546",
+      "last_updated": "2026-01-22T06:19:52.994054+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353809602,
+        "new": 353808318,
+        "timestamp": "2026-01-22T06:19:52.994054+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGbDg_iVa6OmMhTy379xLXAPYxSiDN7xmFY1uEDwonfAo2LTQeocAU_DEFlaU9vZ3Q&_nc_ohc=QgimBkcuUvAQ7kNvwFYUyhY&_nc_gid=GhGmxR-sw_roZYGjZfHjyw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpdY6455UrhShIUsqFy09avHXozIzZ_Y1cVbFIbrJC2Sg&oe=6976961E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHbQ14yTNTv9fCr4EabHouYBn49tyemaB6CtevB3md9qb7lUZCop-fhPxgn4st6RnM&_nc_ohc=QgimBkcuUvAQ7kNvwHka5Ar&_nc_gid=I-ClD8M5GaBi3ULADH0p1A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpRlmeQV__s7JtRd1VN37UgwK3pIvd4IbQqeHVHn5RsYg&oe=6977AF5E&_nc_sid=8b3546",
+        "timestamp": "2026-01-22T06:19:52.994054+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-23T00:56:17.052895+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353799961,
+      "following": 355,
+      "posts": 6579,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgMF1AnCPT1pS9sRHYmo1CwB-wYJNNnmLLLfjiP5FRDtCMJS5tVdClS4QZgWuj1tU&_nc_ohc=QgimBkcuUvAQ7kNvwFj5IRX&_nc_gid=fvIYNKInEnPphj29BAOTfw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDCOhXb0UuuXKdzpoMcgpWOdT8HWHUk9Rz_OmFFC9C0g&oe=6978905E&_nc_sid=8b3546",
+      "last_updated": "2026-01-23T00:56:17.052895+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353808318,
+        "new": 353799961,
+        "timestamp": "2026-01-23T00:56:17.052895+00:00"
+      },
+      "posts": {
+        "old": 6578,
+        "new": 6579,
+        "timestamp": "2026-01-23T00:56:17.052895+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHbQ14yTNTv9fCr4EabHouYBn49tyemaB6CtevB3md9qb7lUZCop-fhPxgn4st6RnM&_nc_ohc=QgimBkcuUvAQ7kNvwHka5Ar&_nc_gid=I-ClD8M5GaBi3ULADH0p1A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpRlmeQV__s7JtRd1VN37UgwK3pIvd4IbQqeHVHn5RsYg&oe=6977AF5E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgMF1AnCPT1pS9sRHYmo1CwB-wYJNNnmLLLfjiP5FRDtCMJS5tVdClS4QZgWuj1tU&_nc_ohc=QgimBkcuUvAQ7kNvwFj5IRX&_nc_gid=fvIYNKInEnPphj29BAOTfw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDCOhXb0UuuXKdzpoMcgpWOdT8HWHUk9Rz_OmFFC9C0g&oe=6978905E&_nc_sid=8b3546",
+        "timestamp": "2026-01-23T00:56:17.052895+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-24T18:16:08.851861+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353793274,
+      "following": 355,
+      "posts": 6579,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1XnRQwGmmQQtAikHjnuYU1_CG43L7tjot89MopQb2jdnuiSItWCt-MUjI75mw2vE&_nc_ohc=e84Mf243jFIQ7kNvwGUF3vr&_nc_gid=LJ12rpqHrQCVyKMpsJCsaQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpumsYNzQCvPUryPsP968biT9BxSIq3rxZA2fLXC6Izjw&oe=697AFB1E&_nc_sid=8b3546",
+      "last_updated": "2026-01-24T18:16:08.851861+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353799961,
+        "new": 353793274,
+        "timestamp": "2026-01-24T18:16:08.851861+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgMF1AnCPT1pS9sRHYmo1CwB-wYJNNnmLLLfjiP5FRDtCMJS5tVdClS4QZgWuj1tU&_nc_ohc=QgimBkcuUvAQ7kNvwFj5IRX&_nc_gid=fvIYNKInEnPphj29BAOTfw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDCOhXb0UuuXKdzpoMcgpWOdT8HWHUk9Rz_OmFFC9C0g&oe=6978905E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1XnRQwGmmQQtAikHjnuYU1_CG43L7tjot89MopQb2jdnuiSItWCt-MUjI75mw2vE&_nc_ohc=e84Mf243jFIQ7kNvwGUF3vr&_nc_gid=LJ12rpqHrQCVyKMpsJCsaQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpumsYNzQCvPUryPsP968biT9BxSIq3rxZA2fLXC6Izjw&oe=697AFB1E&_nc_sid=8b3546",
+        "timestamp": "2026-01-24T18:16:08.851861+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-25T12:21:09.853989+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353781366,
+      "following": 355,
+      "posts": 6579,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGz6PnJSS6GuUeJ0t3MrnceK0WcSdKzumrne8J06EFKW-scR0GwqyoSyXmEFyf-PGI&_nc_ohc=e84Mf243jFIQ7kNvwFzp9j7&_nc_gid=xD8inO11V_O3Do8RBZfxGw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo4MYie_OqTZwY3mvHm-2fZAkZZgbYyyv-hLE3g804ngQ&oe=697BDC1E&_nc_sid=8b3546",
+      "last_updated": "2026-01-25T12:21:09.853989+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353793274,
+        "new": 353781366,
+        "timestamp": "2026-01-25T12:21:09.853989+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1XnRQwGmmQQtAikHjnuYU1_CG43L7tjot89MopQb2jdnuiSItWCt-MUjI75mw2vE&_nc_ohc=e84Mf243jFIQ7kNvwGUF3vr&_nc_gid=LJ12rpqHrQCVyKMpsJCsaQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpumsYNzQCvPUryPsP968biT9BxSIq3rxZA2fLXC6Izjw&oe=697AFB1E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGz6PnJSS6GuUeJ0t3MrnceK0WcSdKzumrne8J06EFKW-scR0GwqyoSyXmEFyf-PGI&_nc_ohc=e84Mf243jFIQ7kNvwFzp9j7&_nc_gid=xD8inO11V_O3Do8RBZfxGw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo4MYie_OqTZwY3mvHm-2fZAkZZgbYyyv-hLE3g804ngQ&oe=697BDC1E&_nc_sid=8b3546",
+        "timestamp": "2026-01-25T12:21:09.853989+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-27T00:58:46.170678+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353756083,
+      "following": 355,
+      "posts": 6581,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGg2UJtCjYX6q_eNmN-JyOa-7zxWCg3bm6JohVC1_vrzS9aQXDzMdPCDjdrs7SO3ig&_nc_ohc=54BV8JMvLBIQ7kNvwH-_tXy&_nc_gid=5ZQ0QS0uE9C4byPLnb4z-w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpEr18_W3dBB-_hmB0I63EXpfBST71aCWk8yOtTBQ_BeA&oe=697DD65E&_nc_sid=8b3546",
+      "last_updated": "2026-01-27T00:58:46.170678+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353781366,
+        "new": 353756083,
+        "timestamp": "2026-01-27T00:58:46.170678+00:00"
+      },
+      "posts": {
+        "old": 6579,
+        "new": 6581,
+        "timestamp": "2026-01-27T00:58:46.170678+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGz6PnJSS6GuUeJ0t3MrnceK0WcSdKzumrne8J06EFKW-scR0GwqyoSyXmEFyf-PGI&_nc_ohc=e84Mf243jFIQ7kNvwFzp9j7&_nc_gid=xD8inO11V_O3Do8RBZfxGw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo4MYie_OqTZwY3mvHm-2fZAkZZgbYyyv-hLE3g804ngQ&oe=697BDC1E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGg2UJtCjYX6q_eNmN-JyOa-7zxWCg3bm6JohVC1_vrzS9aQXDzMdPCDjdrs7SO3ig&_nc_ohc=54BV8JMvLBIQ7kNvwH-_tXy&_nc_gid=5ZQ0QS0uE9C4byPLnb4z-w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpEr18_W3dBB-_hmB0I63EXpfBST71aCWk8yOtTBQ_BeA&oe=697DD65E&_nc_sid=8b3546",
+        "timestamp": "2026-01-27T00:58:46.170678+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-28T00:56:02.048774+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353742915,
+      "following": 355,
+      "posts": 6582,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJmFSIBm8ORP_Pi3M6rZ6F7sKfX5xtaOkaz0ZqiOV8YsJ7nGsb2LcITrqLM--nQX4&_nc_ohc=54BV8JMvLBIQ7kNvwEzPWnu&_nc_gid=vQ2yiR0uaudUJteYJ-rwDA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afpm25H6PRPZEMKtJtS-e1rCQQuAGD-6LKB8q-Tfx0YxlA&oe=697F27DE&_nc_sid=8b3546",
+      "last_updated": "2026-01-28T00:56:02.048774+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353756083,
+        "new": 353742915,
+        "timestamp": "2026-01-28T00:56:02.048774+00:00"
+      },
+      "posts": {
+        "old": 6581,
+        "new": 6582,
+        "timestamp": "2026-01-28T00:56:02.048774+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGg2UJtCjYX6q_eNmN-JyOa-7zxWCg3bm6JohVC1_vrzS9aQXDzMdPCDjdrs7SO3ig&_nc_ohc=54BV8JMvLBIQ7kNvwH-_tXy&_nc_gid=5ZQ0QS0uE9C4byPLnb4z-w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpEr18_W3dBB-_hmB0I63EXpfBST71aCWk8yOtTBQ_BeA&oe=697DD65E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJmFSIBm8ORP_Pi3M6rZ6F7sKfX5xtaOkaz0ZqiOV8YsJ7nGsb2LcITrqLM--nQX4&_nc_ohc=54BV8JMvLBIQ7kNvwEzPWnu&_nc_gid=vQ2yiR0uaudUJteYJ-rwDA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afpm25H6PRPZEMKtJtS-e1rCQQuAGD-6LKB8q-Tfx0YxlA&oe=697F27DE&_nc_sid=8b3546",
+        "timestamp": "2026-01-28T00:56:02.048774+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-28T06:20:51.674623+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353741044,
+      "following": 355,
+      "posts": 6582,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGMMPLwF6-XmfOsY90j0GXwdhvZSWAaF_JkI0uK8UEKwNEX__Vcg_fQBRs_QwnV5Ow&_nc_ohc=54BV8JMvLBIQ7kNvwEZdF1o&_nc_gid=qsPQZ42eGEMlZH_dv77wBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoBJzahiFNeuN2mW-8vV6OwT088gv77BiUHkjG25ot9VA&oe=697F985E&_nc_sid=8b3546",
+      "last_updated": "2026-01-28T06:20:51.674623+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353742915,
+        "new": 353741044,
+        "timestamp": "2026-01-28T06:20:51.674623+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJmFSIBm8ORP_Pi3M6rZ6F7sKfX5xtaOkaz0ZqiOV8YsJ7nGsb2LcITrqLM--nQX4&_nc_ohc=54BV8JMvLBIQ7kNvwEzPWnu&_nc_gid=vQ2yiR0uaudUJteYJ-rwDA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afpm25H6PRPZEMKtJtS-e1rCQQuAGD-6LKB8q-Tfx0YxlA&oe=697F27DE&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGMMPLwF6-XmfOsY90j0GXwdhvZSWAaF_JkI0uK8UEKwNEX__Vcg_fQBRs_QwnV5Ow&_nc_ohc=54BV8JMvLBIQ7kNvwEZdF1o&_nc_gid=qsPQZ42eGEMlZH_dv77wBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoBJzahiFNeuN2mW-8vV6OwT088gv77BiUHkjG25ot9VA&oe=697F985E&_nc_sid=8b3546",
+        "timestamp": "2026-01-28T06:20:51.674623+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-30T01:03:49.387673+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353704825,
+      "following": 355,
+      "posts": 6585,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFcbMvtcRLbgVtRmcrcw8bmtCQ2F3QaHEU6mNc581kky9JhlpwP_isByZ7WL1IE5_I&_nc_ohc=66tDIUlYohkQ7kNvwHiGIGU&_nc_gid=pVzFkJPBQC373wVKFr9TDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoZPhEnse_qq_sfjCTfJzDGbRmSWTBJA95FxDRGHIi3vQ&oe=6981CADE&_nc_sid=8b3546",
+      "last_updated": "2026-01-30T01:03:49.387673+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353741044,
+        "new": 353704825,
+        "timestamp": "2026-01-30T01:03:49.387673+00:00"
+      },
+      "posts": {
+        "old": 6582,
+        "new": 6585,
+        "timestamp": "2026-01-30T01:03:49.387673+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGMMPLwF6-XmfOsY90j0GXwdhvZSWAaF_JkI0uK8UEKwNEX__Vcg_fQBRs_QwnV5Ow&_nc_ohc=54BV8JMvLBIQ7kNvwEZdF1o&_nc_gid=qsPQZ42eGEMlZH_dv77wBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoBJzahiFNeuN2mW-8vV6OwT088gv77BiUHkjG25ot9VA&oe=697F985E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFcbMvtcRLbgVtRmcrcw8bmtCQ2F3QaHEU6mNc581kky9JhlpwP_isByZ7WL1IE5_I&_nc_ohc=66tDIUlYohkQ7kNvwHiGIGU&_nc_gid=pVzFkJPBQC373wVKFr9TDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoZPhEnse_qq_sfjCTfJzDGbRmSWTBJA95FxDRGHIi3vQ&oe=6981CADE&_nc_sid=8b3546",
+        "timestamp": "2026-01-30T01:03:49.387673+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-30T12:29:41.577182+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353697952,
+      "following": 355,
+      "posts": 6585,
+      "profile_pic_url": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH5nNJRByK1MIl7gPlGQrxL-DiG33AVk_Zp5Id8Ui-Xp8T8I4Z5TEL8hxcR9C-Oc6M&_nc_ohc=66tDIUlYohkQ7kNvwERaVEn&_nc_gid=mGAh_oAFAtb7NbiKIvaXjw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpeIOIl_ZdGUvrTTNh_HhG3KhnGOZoKdLV8yFEU72RRjQ&oe=6982739E&_nc_sid=8b3546",
+      "last_updated": "2026-01-30T12:29:41.577182+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353704825,
+        "new": 353697952,
+        "timestamp": "2026-01-30T12:29:41.577182+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFcbMvtcRLbgVtRmcrcw8bmtCQ2F3QaHEU6mNc581kky9JhlpwP_isByZ7WL1IE5_I&_nc_ohc=66tDIUlYohkQ7kNvwHiGIGU&_nc_gid=pVzFkJPBQC373wVKFr9TDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoZPhEnse_qq_sfjCTfJzDGbRmSWTBJA95FxDRGHIi3vQ&oe=6981CADE&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH5nNJRByK1MIl7gPlGQrxL-DiG33AVk_Zp5Id8Ui-Xp8T8I4Z5TEL8hxcR9C-Oc6M&_nc_ohc=66tDIUlYohkQ7kNvwERaVEn&_nc_gid=mGAh_oAFAtb7NbiKIvaXjw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpeIOIl_ZdGUvrTTNh_HhG3KhnGOZoKdLV8yFEU72RRjQ&oe=6982739E&_nc_sid=8b3546",
+        "timestamp": "2026-01-30T12:29:41.577182+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-31T06:24:43.468854+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353682456,
+      "following": 355,
+      "posts": 6585,
+      "profile_pic_url": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9gcjPDTR9LuZbii3hVvNvuTyoCCy8bSkKGBLdAAYTzEBmI87W7gJq4uch-E2KYY0&_nc_ohc=66tDIUlYohkQ7kNvwHYJuf4&_nc_gid=3GcJ203z_RgjdMaPPvz6lA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfurxYE7bnkFTIXEE-rt0qam9IVBA2CUJ_iJyLkYNpNI3g&oe=69838CDE&_nc_sid=8b3546",
+      "last_updated": "2026-01-31T06:24:43.468854+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353697952,
+        "new": 353682456,
+        "timestamp": "2026-01-31T06:24:43.468854+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH5nNJRByK1MIl7gPlGQrxL-DiG33AVk_Zp5Id8Ui-Xp8T8I4Z5TEL8hxcR9C-Oc6M&_nc_ohc=66tDIUlYohkQ7kNvwERaVEn&_nc_gid=mGAh_oAFAtb7NbiKIvaXjw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpeIOIl_ZdGUvrTTNh_HhG3KhnGOZoKdLV8yFEU72RRjQ&oe=6982739E&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9gcjPDTR9LuZbii3hVvNvuTyoCCy8bSkKGBLdAAYTzEBmI87W7gJq4uch-E2KYY0&_nc_ohc=66tDIUlYohkQ7kNvwHYJuf4&_nc_gid=3GcJ203z_RgjdMaPPvz6lA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfurxYE7bnkFTIXEE-rt0qam9IVBA2CUJ_iJyLkYNpNI3g&oe=69838CDE&_nc_sid=8b3546",
+        "timestamp": "2026-01-31T06:24:43.468854+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-02T19:28:47.386083+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353651583,
+      "following": 355,
+      "posts": 6585,
+      "profile_pic_url": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHO1DOts_DfExFRLSIBvghmLBeMtkwX0HYPnmYKTS94N1Dnjqz1FqDoAG-2wzfZWwk&_nc_ohc=cTzUF5YWlLcQ7kNvwFP92Lk&_nc_gid=eld1QPsr9NXzPtQL5b-BMA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftDNPzdbja36zBlsbit2n6OJFlAoVaZhIdzmNQHR3aJPA&oe=6986D89E&_nc_sid=8b3546",
+      "last_updated": "2026-02-02T19:28:47.386083+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353682456,
+        "new": 353651583,
+        "timestamp": "2026-02-02T19:28:47.386083+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9gcjPDTR9LuZbii3hVvNvuTyoCCy8bSkKGBLdAAYTzEBmI87W7gJq4uch-E2KYY0&_nc_ohc=66tDIUlYohkQ7kNvwHYJuf4&_nc_gid=3GcJ203z_RgjdMaPPvz6lA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfurxYE7bnkFTIXEE-rt0qam9IVBA2CUJ_iJyLkYNpNI3g&oe=69838CDE&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHO1DOts_DfExFRLSIBvghmLBeMtkwX0HYPnmYKTS94N1Dnjqz1FqDoAG-2wzfZWwk&_nc_ohc=cTzUF5YWlLcQ7kNvwFP92Lk&_nc_gid=eld1QPsr9NXzPtQL5b-BMA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftDNPzdbja36zBlsbit2n6OJFlAoVaZhIdzmNQHR3aJPA&oe=6986D89E&_nc_sid=8b3546",
+        "timestamp": "2026-02-02T19:28:47.386083+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-04T06:36:37.405761+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353663263,
+      "following": 355,
+      "posts": 6586,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFIE1cwc-9n8_J_qPBfNGYuchCqM5jrls2s6W76tRsNKVZkPTR05ZBv9SPnzFq3jBM&_nc_ohc=eNs8lVN9HHcQ7kNvwG6Bcgl&_nc_gid=XpFqmkd6NTrvtkzr6hwyrQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfunXOEMV2YxhYpzFcZwor8inzgLGe1afPPLLezyk9AC5A&oe=6988D2DE&_nc_sid=8b3546",
+      "last_updated": "2026-02-04T06:36:37.405761+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353651583,
+        "new": 353663263,
+        "timestamp": "2026-02-04T06:36:37.405761+00:00"
+      },
+      "posts": {
+        "old": 6585,
+        "new": 6586,
+        "timestamp": "2026-02-04T06:36:37.405761+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHO1DOts_DfExFRLSIBvghmLBeMtkwX0HYPnmYKTS94N1Dnjqz1FqDoAG-2wzfZWwk&_nc_ohc=cTzUF5YWlLcQ7kNvwFP92Lk&_nc_gid=eld1QPsr9NXzPtQL5b-BMA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftDNPzdbja36zBlsbit2n6OJFlAoVaZhIdzmNQHR3aJPA&oe=6986D89E&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFIE1cwc-9n8_J_qPBfNGYuchCqM5jrls2s6W76tRsNKVZkPTR05ZBv9SPnzFq3jBM&_nc_ohc=eNs8lVN9HHcQ7kNvwG6Bcgl&_nc_gid=XpFqmkd6NTrvtkzr6hwyrQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfunXOEMV2YxhYpzFcZwor8inzgLGe1afPPLLezyk9AC5A&oe=6988D2DE&_nc_sid=8b3546",
+        "timestamp": "2026-02-04T06:36:37.405761+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-05T19:35:46.561358+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353645865,
+      "following": 355,
+      "posts": 6589,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFj60JtkBFvM9dtRPyhPskIANlpGZmGUr3x1RUSkkiFjEZhbQGmaVdzU2p87MGUn0M&_nc_ohc=eNs8lVN9HHcQ7kNvwELkUZj&_nc_gid=wyUYZ0MsSJamp13Q-krXZw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afu_3h5I9N-RPrIBxguVN0Gbcz6osEMy_IyF_jLkev6_SA&oe=698ACD1E&_nc_sid=8b3546",
+      "last_updated": "2026-02-05T19:35:46.561358+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353663263,
+        "new": 353645865,
+        "timestamp": "2026-02-05T19:35:46.561358+00:00"
+      },
+      "posts": {
+        "old": 6586,
+        "new": 6589,
+        "timestamp": "2026-02-05T19:35:46.561358+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFIE1cwc-9n8_J_qPBfNGYuchCqM5jrls2s6W76tRsNKVZkPTR05ZBv9SPnzFq3jBM&_nc_ohc=eNs8lVN9HHcQ7kNvwG6Bcgl&_nc_gid=XpFqmkd6NTrvtkzr6hwyrQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfunXOEMV2YxhYpzFcZwor8inzgLGe1afPPLLezyk9AC5A&oe=6988D2DE&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFj60JtkBFvM9dtRPyhPskIANlpGZmGUr3x1RUSkkiFjEZhbQGmaVdzU2p87MGUn0M&_nc_ohc=eNs8lVN9HHcQ7kNvwELkUZj&_nc_gid=wyUYZ0MsSJamp13Q-krXZw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afu_3h5I9N-RPrIBxguVN0Gbcz6osEMy_IyF_jLkev6_SA&oe=698ACD1E&_nc_sid=8b3546",
+        "timestamp": "2026-02-05T19:35:46.561358+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-06T13:03:41.696684+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353625275,
+      "following": 355,
+      "posts": 6589,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF7jJ_tUp3uxVtRKA90qkOK9KObrApW1Owewpqi0ooso-GS1VoE3hAaEIbkGMD4jSc&_nc_ohc=eNs8lVN9HHcQ7kNvwH2JDRO&_nc_gid=oUgZwoX1z1rH83r6HyFG-A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afv4xsuCX2DLAhfaBGdy8NZGVzktNesTsFfPTlweBL8t_A&oe=698BAE1E&_nc_sid=8b3546",
+      "last_updated": "2026-02-06T13:03:41.696684+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353645865,
+        "new": 353625275,
+        "timestamp": "2026-02-06T13:03:41.696684+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFj60JtkBFvM9dtRPyhPskIANlpGZmGUr3x1RUSkkiFjEZhbQGmaVdzU2p87MGUn0M&_nc_ohc=eNs8lVN9HHcQ7kNvwELkUZj&_nc_gid=wyUYZ0MsSJamp13Q-krXZw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afu_3h5I9N-RPrIBxguVN0Gbcz6osEMy_IyF_jLkev6_SA&oe=698ACD1E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF7jJ_tUp3uxVtRKA90qkOK9KObrApW1Owewpqi0ooso-GS1VoE3hAaEIbkGMD4jSc&_nc_ohc=eNs8lVN9HHcQ7kNvwH2JDRO&_nc_gid=oUgZwoX1z1rH83r6HyFG-A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afv4xsuCX2DLAhfaBGdy8NZGVzktNesTsFfPTlweBL8t_A&oe=698BAE1E&_nc_sid=8b3546",
+        "timestamp": "2026-02-06T13:03:41.696684+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-06T19:33:22.385146+00:00",
+    "snapshot": {
+      "username": "kimkardashian",
+      "full_name": "Kim Kardashian",
+      "biography": "@SKIMS",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 353634408,
+      "following": 355,
+      "posts": 6589,
+      "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmNhbmFyeSJ9&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHKKQT_EeJ6BNH2LzGDbj9Sa6siUQkWg2Qv2DOCAuUD2zLRoZw5YdX8Eg2Ontak9iE&_nc_ohc=eNs8lVN9HHcQ7kNvwFtMUbJ&_nc_gid=1u-H9KtrQjWklG3YzN0CEw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftH3NiHU6-eNeEWoiB24Yg4mJzWdTkipGrsJ5woMA6ISw&oe=698C1E9E&_nc_sid=8b3546",
+      "last_updated": "2026-02-06T19:33:22.385146+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/kimkardashian/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 353625275,
+        "new": 353634408,
+        "timestamp": "2026-02-06T19:33:22.385146+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF7jJ_tUp3uxVtRKA90qkOK9KObrApW1Owewpqi0ooso-GS1VoE3hAaEIbkGMD4jSc&_nc_ohc=eNs8lVN9HHcQ7kNvwH2JDRO&_nc_gid=oUgZwoX1z1rH83r6HyFG-A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afv4xsuCX2DLAhfaBGdy8NZGVzktNesTsFfPTlweBL8t_A&oe=698BAE1E&_nc_sid=8b3546",
+        "new": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/314397231_636674618202803_1672434101401302981_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDI4LmNhbmFyeSJ9&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHKKQT_EeJ6BNH2LzGDbj9Sa6siUQkWg2Qv2DOCAuUD2zLRoZw5YdX8Eg2Ontak9iE&_nc_ohc=eNs8lVN9HHcQ7kNvwFtMUbJ&_nc_gid=1u-H9KtrQjWklG3YzN0CEw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftH3NiHU6-eNeEWoiB24Yg4mJzWdTkipGrsJ5woMA6ISw&oe=698C1E9E&_nc_sid=8b3546",
+        "timestamp": "2026-02-06T19:33:22.385146+00:00"
+      }
+    }
+  }
+]

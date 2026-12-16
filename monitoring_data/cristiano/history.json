@@ -1,0 +1,601 @@
+[
+  {
+    "timestamp": "2026-01-20T00:54:22.000442+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670823506,
+      "following": 626,
+      "posts": 4000,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFedRh_zqmfb3rqeyekOBYSz0RtYUBTCc8xXYD2ppJdAF-L8LR4nDO-5i2JAGKjTc8&_nc_ohc=2n8wKeS0mAIQ7kNvwErP-he&_nc_gid=FgVl7xm22PxSnY-wHKV0qw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afra8kg8ZKgfIdlGPSuY0l0xap3iiwmW_9Eoc0FaNVCrsg&oe=6974B4DE&_nc_sid=8b3546",
+      "last_updated": "2026-01-20T00:54:22.000442+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {}
+  },
+  {
+    "timestamp": "2026-01-21T06:20:55.234444+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670815636,
+      "following": 626,
+      "posts": 4000,
+      "profile_pic_url": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEPctwyZ3V3K_gMkoDJrPARTVlguXngtv6kyiCSohHaV8Khi3R0JmH-9fXhy9DmMB8&_nc_ohc=i3MfWuPGrD0Q7kNvwG_Z2sB&_nc_gid=6GCI9BT1XljlPNmTWW2snQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpL-HDWs1AR-m-t-MQHnxsEU1GIhr7oMz0WYWvjFf4Qfg&oe=69763E9E&_nc_sid=8b3546",
+      "last_updated": "2026-01-21T06:20:55.234444+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670823506,
+        "new": 670815636,
+        "timestamp": "2026-01-21T06:20:55.234444+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFedRh_zqmfb3rqeyekOBYSz0RtYUBTCc8xXYD2ppJdAF-L8LR4nDO-5i2JAGKjTc8&_nc_ohc=2n8wKeS0mAIQ7kNvwErP-he&_nc_gid=FgVl7xm22PxSnY-wHKV0qw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afra8kg8ZKgfIdlGPSuY0l0xap3iiwmW_9Eoc0FaNVCrsg&oe=6974B4DE&_nc_sid=8b3546",
+        "new": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEPctwyZ3V3K_gMkoDJrPARTVlguXngtv6kyiCSohHaV8Khi3R0JmH-9fXhy9DmMB8&_nc_ohc=i3MfWuPGrD0Q7kNvwG_Z2sB&_nc_gid=6GCI9BT1XljlPNmTWW2snQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpL-HDWs1AR-m-t-MQHnxsEU1GIhr7oMz0WYWvjFf4Qfg&oe=69763E9E&_nc_sid=8b3546",
+        "timestamp": "2026-01-21T06:20:55.234444+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-23T06:19:10.791865+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670821557,
+      "following": 627,
+      "posts": 4001,
+      "profile_pic_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE4E1iGt5ELjsmYPHSZhUvPJcXcaFBiiWp8WlrLbrIWUWzfsdmL6Z51XAzXNA911R4&_nc_ohc=i3MfWuPGrD0Q7kNvwH2E6cL&_nc_gid=9B7v5fGuRoZQy8Vjm72W6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr9ormApiMSCt2mMtnUib65s8TXdpmu9rnXjqdC6lQtyw&oe=6978E19E&_nc_sid=8b3546",
+      "last_updated": "2026-01-23T06:19:10.791865+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670815636,
+        "new": 670821557,
+        "timestamp": "2026-01-23T06:19:10.791865+00:00"
+      },
+      "following": {
+        "old": 626,
+        "new": 627,
+        "timestamp": "2026-01-23T06:19:10.791865+00:00"
+      },
+      "posts": {
+        "old": 4000,
+        "new": 4001,
+        "timestamp": "2026-01-23T06:19:10.791865+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEPctwyZ3V3K_gMkoDJrPARTVlguXngtv6kyiCSohHaV8Khi3R0JmH-9fXhy9DmMB8&_nc_ohc=i3MfWuPGrD0Q7kNvwG_Z2sB&_nc_gid=6GCI9BT1XljlPNmTWW2snQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpL-HDWs1AR-m-t-MQHnxsEU1GIhr7oMz0WYWvjFf4Qfg&oe=69763E9E&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE4E1iGt5ELjsmYPHSZhUvPJcXcaFBiiWp8WlrLbrIWUWzfsdmL6Z51XAzXNA911R4&_nc_ohc=i3MfWuPGrD0Q7kNvwH2E6cL&_nc_gid=9B7v5fGuRoZQy8Vjm72W6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr9ormApiMSCt2mMtnUib65s8TXdpmu9rnXjqdC6lQtyw&oe=6978E19E&_nc_sid=8b3546",
+        "timestamp": "2026-01-23T06:19:10.791865+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-23T12:24:03.343053+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670821557,
+      "following": 627,
+      "posts": 4001,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QELkcVxMg9IwqlmfWRVj00U1Zou9R5APP4NHWu3RN1nsdIsAxSCEw_cTc74Ru1i9TU&_nc_ohc=i3MfWuPGrD0Q7kNvwFhN0pm&_nc_gid=5ntLWJQIPHNNUSsSLKj54A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDx1OURFjYTTazpwShHMTNeVTZOycbFrkdtl855U3QgA&oe=6979521E&_nc_sid=8b3546",
+      "last_updated": "2026-01-23T12:24:03.343053+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE4E1iGt5ELjsmYPHSZhUvPJcXcaFBiiWp8WlrLbrIWUWzfsdmL6Z51XAzXNA911R4&_nc_ohc=i3MfWuPGrD0Q7kNvwH2E6cL&_nc_gid=9B7v5fGuRoZQy8Vjm72W6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr9ormApiMSCt2mMtnUib65s8TXdpmu9rnXjqdC6lQtyw&oe=6978E19E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QELkcVxMg9IwqlmfWRVj00U1Zou9R5APP4NHWu3RN1nsdIsAxSCEw_cTc74Ru1i9TU&_nc_ohc=i3MfWuPGrD0Q7kNvwFhN0pm&_nc_gid=5ntLWJQIPHNNUSsSLKj54A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDx1OURFjYTTazpwShHMTNeVTZOycbFrkdtl855U3QgA&oe=6979521E&_nc_sid=8b3546",
+        "timestamp": "2026-01-23T12:24:03.343053+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-23T18:18:18.435199+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670834363,
+      "following": 626,
+      "posts": 4001,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGIqjz0xl3OK5zXuAMV-Y_QI3R1e48nbhmm75QrbBkakSwHFRwC6S4XL0NMS8zxhFY&_nc_ohc=i3MfWuPGrD0Q7kNvwGlkD-K&_nc_gid=B6L4Li4hbeIfFWyrhlcTjg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoYHGU1PbY3o61ejJMSyAfcv1SHg8znH9QNrNy8glN7jA&oe=69798A5E&_nc_sid=8b3546",
+      "last_updated": "2026-01-23T18:18:18.435199+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670821557,
+        "new": 670834363,
+        "timestamp": "2026-01-23T18:18:18.435199+00:00"
+      },
+      "following": {
+        "old": 627,
+        "new": 626,
+        "timestamp": "2026-01-23T18:18:18.435199+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QELkcVxMg9IwqlmfWRVj00U1Zou9R5APP4NHWu3RN1nsdIsAxSCEw_cTc74Ru1i9TU&_nc_ohc=i3MfWuPGrD0Q7kNvwFhN0pm&_nc_gid=5ntLWJQIPHNNUSsSLKj54A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDx1OURFjYTTazpwShHMTNeVTZOycbFrkdtl855U3QgA&oe=6979521E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGIqjz0xl3OK5zXuAMV-Y_QI3R1e48nbhmm75QrbBkakSwHFRwC6S4XL0NMS8zxhFY&_nc_ohc=i3MfWuPGrD0Q7kNvwGlkD-K&_nc_gid=B6L4Li4hbeIfFWyrhlcTjg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoYHGU1PbY3o61ejJMSyAfcv1SHg8znH9QNrNy8glN7jA&oe=69798A5E&_nc_sid=8b3546",
+        "timestamp": "2026-01-23T18:18:18.435199+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-26T12:24:34.230117+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670861915,
+      "following": 627,
+      "posts": 4002,
+      "profile_pic_url": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHlghLBLyRvH7MSuqbTIC_9WpfeP588pEp4lQp1V2p7O9IDBlooG17am20Tew8vcUU&_nc_ohc=KQ5Og1oEisAQ7kNvwE_ZJyb&_nc_gid=lzkBRG0KXI1rBB3XwAX0Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpybtlJFx7DbNxZ8gwphgY1xgGPkmuZSNVhY5CsHL4baw&oe=697D469E&_nc_sid=8b3546",
+      "last_updated": "2026-01-26T12:24:34.230117+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670834363,
+        "new": 670861915,
+        "timestamp": "2026-01-26T12:24:34.230117+00:00"
+      },
+      "following": {
+        "old": 626,
+        "new": 627,
+        "timestamp": "2026-01-26T12:24:34.230117+00:00"
+      },
+      "posts": {
+        "old": 4001,
+        "new": 4002,
+        "timestamp": "2026-01-26T12:24:34.230117+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGIqjz0xl3OK5zXuAMV-Y_QI3R1e48nbhmm75QrbBkakSwHFRwC6S4XL0NMS8zxhFY&_nc_ohc=i3MfWuPGrD0Q7kNvwGlkD-K&_nc_gid=B6L4Li4hbeIfFWyrhlcTjg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoYHGU1PbY3o61ejJMSyAfcv1SHg8znH9QNrNy8glN7jA&oe=69798A5E&_nc_sid=8b3546",
+        "new": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHlghLBLyRvH7MSuqbTIC_9WpfeP588pEp4lQp1V2p7O9IDBlooG17am20Tew8vcUU&_nc_ohc=KQ5Og1oEisAQ7kNvwE_ZJyb&_nc_gid=lzkBRG0KXI1rBB3XwAX0Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpybtlJFx7DbNxZ8gwphgY1xgGPkmuZSNVhY5CsHL4baw&oe=697D469E&_nc_sid=8b3546",
+        "timestamp": "2026-01-26T12:24:34.230117+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-27T06:19:52.450625+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670858678,
+      "following": 627,
+      "posts": 4003,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QEkWrUm6GaDQ9p6OuLf6b2_ZgJcXVpl-NhkXl7Ap0zpST0WjNAqhUzNHLzCpbX0jd0&_nc_ohc=5gOg3ZuaZWEQ7kNvwFOKOE9&_nc_gid=vNY4VDGAEaReQ_LFKHqQug&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1xYn82ruuXjR-to31nhku5lVN0_Ysupcp1GgVrHHYxA&oe=697E279E&_nc_sid=8b3546",
+      "last_updated": "2026-01-27T06:19:52.450625+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670861915,
+        "new": 670858678,
+        "timestamp": "2026-01-27T06:19:52.450625+00:00"
+      },
+      "posts": {
+        "old": 4002,
+        "new": 4003,
+        "timestamp": "2026-01-27T06:19:52.450625+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHlghLBLyRvH7MSuqbTIC_9WpfeP588pEp4lQp1V2p7O9IDBlooG17am20Tew8vcUU&_nc_ohc=KQ5Og1oEisAQ7kNvwE_ZJyb&_nc_gid=lzkBRG0KXI1rBB3XwAX0Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpybtlJFx7DbNxZ8gwphgY1xgGPkmuZSNVhY5CsHL4baw&oe=697D469E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QEkWrUm6GaDQ9p6OuLf6b2_ZgJcXVpl-NhkXl7Ap0zpST0WjNAqhUzNHLzCpbX0jd0&_nc_ohc=5gOg3ZuaZWEQ7kNvwFOKOE9&_nc_gid=vNY4VDGAEaReQ_LFKHqQug&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1xYn82ruuXjR-to31nhku5lVN0_Ysupcp1GgVrHHYxA&oe=697E279E&_nc_sid=8b3546",
+        "timestamp": "2026-01-27T06:19:52.450625+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:03:27.832799+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670879369,
+      "following": 626,
+      "posts": 4004,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH8CCWpmJT_CKx1X5ebnYLs6cknG78H8tSrDBWceR73FIIoWTwIQkqstqmDz3pKEhY&_nc_ohc=5gOg3ZuaZWEQ7kNvwEJHGuN&_nc_gid=Yzm-ZN8Wby5PsAexCwHkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqBsDobrwPV_vFAjvCoU80UEEVQ8bt_kjsDBlETj8C7fA&oe=6980925E&_nc_sid=8b3546",
+      "last_updated": "2026-01-29T01:03:27.832799+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670858678,
+        "new": 670879369,
+        "timestamp": "2026-01-29T01:03:27.832799+00:00"
+      },
+      "following": {
+        "old": 627,
+        "new": 626,
+        "timestamp": "2026-01-29T01:03:27.832799+00:00"
+      },
+      "posts": {
+        "old": 4003,
+        "new": 4004,
+        "timestamp": "2026-01-29T01:03:27.832799+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QEkWrUm6GaDQ9p6OuLf6b2_ZgJcXVpl-NhkXl7Ap0zpST0WjNAqhUzNHLzCpbX0jd0&_nc_ohc=5gOg3ZuaZWEQ7kNvwFOKOE9&_nc_gid=vNY4VDGAEaReQ_LFKHqQug&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1xYn82ruuXjR-to31nhku5lVN0_Ysupcp1GgVrHHYxA&oe=697E279E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH8CCWpmJT_CKx1X5ebnYLs6cknG78H8tSrDBWceR73FIIoWTwIQkqstqmDz3pKEhY&_nc_ohc=5gOg3ZuaZWEQ7kNvwEJHGuN&_nc_gid=Yzm-ZN8Wby5PsAexCwHkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqBsDobrwPV_vFAjvCoU80UEEVQ8bt_kjsDBlETj8C7fA&oe=6980925E&_nc_sid=8b3546",
+        "timestamp": "2026-01-29T01:03:27.832799+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-29T12:30:10.373727+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670879369,
+      "following": 626,
+      "posts": 4004,
+      "profile_pic_url": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFTPEcwSJXipMByxxRo9QLe42GLbyaH16gIfvnj3zcG8BcJrfOQ_0Z0p8qoMrbJ6F0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHqX4Li&_nc_gid=mwZhyfMQzlWEpI291yyl6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqxTEywOresZKRvN6T_tEOsZ5cYEP2U98esfU3h9-bT7w&oe=69813B1E&_nc_sid=8b3546",
+      "last_updated": "2026-01-29T12:30:10.373727+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH8CCWpmJT_CKx1X5ebnYLs6cknG78H8tSrDBWceR73FIIoWTwIQkqstqmDz3pKEhY&_nc_ohc=5gOg3ZuaZWEQ7kNvwEJHGuN&_nc_gid=Yzm-ZN8Wby5PsAexCwHkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqBsDobrwPV_vFAjvCoU80UEEVQ8bt_kjsDBlETj8C7fA&oe=6980925E&_nc_sid=8b3546",
+        "new": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFTPEcwSJXipMByxxRo9QLe42GLbyaH16gIfvnj3zcG8BcJrfOQ_0Z0p8qoMrbJ6F0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHqX4Li&_nc_gid=mwZhyfMQzlWEpI291yyl6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqxTEywOresZKRvN6T_tEOsZ5cYEP2U98esfU3h9-bT7w&oe=69813B1E&_nc_sid=8b3546",
+        "timestamp": "2026-01-29T12:30:10.373727+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-29T18:29:26.417323+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670906725,
+      "following": 626,
+      "posts": 4005,
+      "profile_pic_url": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF033EaX0ykvJgZH2F-ZITJvhyknYF-ZGvFCP7nKswBu22Ry97ezT9nUiKQZz71SH0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHbLswa&_nc_gid=XsAsv-fEV8oDpcrjzgdfkw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo_V19B71pnsSQcI10i_yIn7z3rG05B3cpk43Q65py10Q&oe=6981735E&_nc_sid=8b3546",
+      "last_updated": "2026-01-29T18:29:26.417323+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670879369,
+        "new": 670906725,
+        "timestamp": "2026-01-29T18:29:26.417323+00:00"
+      },
+      "posts": {
+        "old": 4004,
+        "new": 4005,
+        "timestamp": "2026-01-29T18:29:26.417323+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-hkg4-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-hkg4-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFTPEcwSJXipMByxxRo9QLe42GLbyaH16gIfvnj3zcG8BcJrfOQ_0Z0p8qoMrbJ6F0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHqX4Li&_nc_gid=mwZhyfMQzlWEpI291yyl6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqxTEywOresZKRvN6T_tEOsZ5cYEP2U98esfU3h9-bT7w&oe=69813B1E&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF033EaX0ykvJgZH2F-ZITJvhyknYF-ZGvFCP7nKswBu22Ry97ezT9nUiKQZz71SH0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHbLswa&_nc_gid=XsAsv-fEV8oDpcrjzgdfkw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo_V19B71pnsSQcI10i_yIn7z3rG05B3cpk43Q65py10Q&oe=6981735E&_nc_sid=8b3546",
+        "timestamp": "2026-01-29T18:29:26.417323+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-30T18:26:23.212488+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670929994,
+      "following": 625,
+      "posts": 4005,
+      "profile_pic_url": "https://scontent-sin6-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5BQGYBakkInE-WflDy_x6cP8yV11C-HvfKgI6tPKkQpwozDmynnveZJk2FC16dLM&_nc_ohc=qnEOmZVJK90Q7kNvwHN0ugh&_nc_gid=ccd_Mug49saguJN2sp_7Sw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpabnzI7jrManNhj8E4x3iC0D1h6qIX2XAHZMVIpufSBg&oe=6982C4DE&_nc_sid=8b3546",
+      "last_updated": "2026-01-30T18:26:23.212488+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670906725,
+        "new": 670929994,
+        "timestamp": "2026-01-30T18:26:23.212488+00:00"
+      },
+      "following": {
+        "old": 626,
+        "new": 625,
+        "timestamp": "2026-01-30T18:26:23.212488+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF033EaX0ykvJgZH2F-ZITJvhyknYF-ZGvFCP7nKswBu22Ry97ezT9nUiKQZz71SH0&_nc_ohc=5gOg3ZuaZWEQ7kNvwHbLswa&_nc_gid=XsAsv-fEV8oDpcrjzgdfkw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo_V19B71pnsSQcI10i_yIn7z3rG05B3cpk43Q65py10Q&oe=6981735E&_nc_sid=8b3546",
+        "new": "https://scontent-sin6-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5BQGYBakkInE-WflDy_x6cP8yV11C-HvfKgI6tPKkQpwozDmynnveZJk2FC16dLM&_nc_ohc=qnEOmZVJK90Q7kNvwHN0ugh&_nc_gid=ccd_Mug49saguJN2sp_7Sw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpabnzI7jrManNhj8E4x3iC0D1h6qIX2XAHZMVIpufSBg&oe=6982C4DE&_nc_sid=8b3546",
+        "timestamp": "2026-01-30T18:26:23.212488+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-31T01:01:06.965752+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670929994,
+      "following": 625,
+      "posts": 4006,
+      "profile_pic_url": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE51JenAB_avoFbqXy4rw8BrBVvNcdfcmXD4JCigcrFC7_afw40mR51NqLsuUNXHxM&_nc_ohc=qnEOmZVJK90Q7kNvwHgWMid&_nc_gid=P8yL1xs31hlHHfYyJNXsPg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsmS-IOnjGcMDePYI2DQyjIVpfA-5RkqEbYZVIOxK8v7g&oe=6983355E&_nc_sid=8b3546",
+      "last_updated": "2026-01-31T01:01:06.965752+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "posts": {
+        "old": 4005,
+        "new": 4006,
+        "timestamp": "2026-01-31T01:01:06.965752+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin6-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5BQGYBakkInE-WflDy_x6cP8yV11C-HvfKgI6tPKkQpwozDmynnveZJk2FC16dLM&_nc_ohc=qnEOmZVJK90Q7kNvwHN0ugh&_nc_gid=ccd_Mug49saguJN2sp_7Sw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpabnzI7jrManNhj8E4x3iC0D1h6qIX2XAHZMVIpufSBg&oe=6982C4DE&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE51JenAB_avoFbqXy4rw8BrBVvNcdfcmXD4JCigcrFC7_afw40mR51NqLsuUNXHxM&_nc_ohc=qnEOmZVJK90Q7kNvwHgWMid&_nc_gid=P8yL1xs31hlHHfYyJNXsPg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsmS-IOnjGcMDePYI2DQyjIVpfA-5RkqEbYZVIOxK8v7g&oe=6983355E&_nc_sid=8b3546",
+        "timestamp": "2026-01-31T01:01:06.965752+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-31T18:17:37.472040+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670957364,
+      "following": 625,
+      "posts": 4006,
+      "profile_pic_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHi-q9C12zdIxUvEjhbpeJ_ShswAiOTp8h1c1Cq40ocbV79fRwyyCyqPuJCsS2a3Zw&_nc_ohc=qnEOmZVJK90Q7kNvwHbOFRE&_nc_gid=RIoRz9mWmW3LJ6JfM8BkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afs3SXaNWUcQzqyu4WlmqRjG5-z1vA8KTy_vgr8w6OIFXg&oe=6984165E&_nc_sid=8b3546",
+      "last_updated": "2026-01-31T18:17:37.472040+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670929994,
+        "new": 670957364,
+        "timestamp": "2026-01-31T18:17:37.472040+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE51JenAB_avoFbqXy4rw8BrBVvNcdfcmXD4JCigcrFC7_afw40mR51NqLsuUNXHxM&_nc_ohc=qnEOmZVJK90Q7kNvwHgWMid&_nc_gid=P8yL1xs31hlHHfYyJNXsPg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsmS-IOnjGcMDePYI2DQyjIVpfA-5RkqEbYZVIOxK8v7g&oe=6983355E&_nc_sid=8b3546",
+        "new": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHi-q9C12zdIxUvEjhbpeJ_ShswAiOTp8h1c1Cq40ocbV79fRwyyCyqPuJCsS2a3Zw&_nc_ohc=qnEOmZVJK90Q7kNvwHbOFRE&_nc_gid=RIoRz9mWmW3LJ6JfM8BkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afs3SXaNWUcQzqyu4WlmqRjG5-z1vA8KTy_vgr8w6OIFXg&oe=6984165E&_nc_sid=8b3546",
+        "timestamp": "2026-01-31T18:17:37.472040+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-02T13:33:00.326100+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670978018,
+      "following": 625,
+      "posts": 4007,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QGtbSu_4EJWVDT8Hr6tUg5ZOZ2PRb19osAeKphXE-QfYWwA8eF3Ce3BkM_727sDKA0&_nc_ohc=g5EODC5kFoMQ7kNvwEk4-6B&_nc_gid=smnNa-B2_NODEvfQ8NtrOQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftCNUg8TUzRMIMM3iKfaLs3VNoTidLL47JQOyMzPsuLig&oe=6986811E&_nc_sid=8b3546",
+      "last_updated": "2026-02-02T13:33:00.326100+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670957364,
+        "new": 670978018,
+        "timestamp": "2026-02-02T13:33:00.326100+00:00"
+      },
+      "posts": {
+        "old": 4006,
+        "new": 4007,
+        "timestamp": "2026-02-02T13:33:00.326100+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHi-q9C12zdIxUvEjhbpeJ_ShswAiOTp8h1c1Cq40ocbV79fRwyyCyqPuJCsS2a3Zw&_nc_ohc=qnEOmZVJK90Q7kNvwHbOFRE&_nc_gid=RIoRz9mWmW3LJ6JfM8BkQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afs3SXaNWUcQzqyu4WlmqRjG5-z1vA8KTy_vgr8w6OIFXg&oe=6984165E&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QGtbSu_4EJWVDT8Hr6tUg5ZOZ2PRb19osAeKphXE-QfYWwA8eF3Ce3BkM_727sDKA0&_nc_ohc=g5EODC5kFoMQ7kNvwEk4-6B&_nc_gid=smnNa-B2_NODEvfQ8NtrOQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftCNUg8TUzRMIMM3iKfaLs3VNoTidLL47JQOyMzPsuLig&oe=6986811E&_nc_sid=8b3546",
+        "timestamp": "2026-02-02T13:33:00.326100+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-03T07:06:53.589382+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 670987864,
+      "following": 625,
+      "posts": 4007,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfcflkkdcWIIF0Jw-pBtsIZ8lMFuLk9C2B4qw4zhijBwDNqFyuYWVJskfi0DK1NXs&_nc_ohc=g5EODC5kFoMQ7kNvwFZgt7I&_nc_gid=aq4T4aP6KuFmaA-4IvBTeg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afso60gw1yrFi2yo5MhmXqx9OHYfigGOREGyuqhNE5yOlA&oe=6987621E&_nc_sid=8b3546",
+      "last_updated": "2026-02-03T07:06:53.589382+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670978018,
+        "new": 670987864,
+        "timestamp": "2026-02-03T07:06:53.589382+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=103&_nc_oc=Q6cZ2QGtbSu_4EJWVDT8Hr6tUg5ZOZ2PRb19osAeKphXE-QfYWwA8eF3Ce3BkM_727sDKA0&_nc_ohc=g5EODC5kFoMQ7kNvwEk4-6B&_nc_gid=smnNa-B2_NODEvfQ8NtrOQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftCNUg8TUzRMIMM3iKfaLs3VNoTidLL47JQOyMzPsuLig&oe=6986811E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfcflkkdcWIIF0Jw-pBtsIZ8lMFuLk9C2B4qw4zhijBwDNqFyuYWVJskfi0DK1NXs&_nc_ohc=g5EODC5kFoMQ7kNvwFZgt7I&_nc_gid=aq4T4aP6KuFmaA-4IvBTeg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afso60gw1yrFi2yo5MhmXqx9OHYfigGOREGyuqhNE5yOlA&oe=6987621E&_nc_sid=8b3546",
+        "timestamp": "2026-02-03T07:06:53.589382+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-03T18:40:46.611166+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 671015001,
+      "following": 625,
+      "posts": 4007,
+      "profile_pic_url": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHNd3pbDxxRuuH72yW_sSk77ApAw_CxTAmS_Dm096MC-gM94yIspWifWNETDiv2PdE&_nc_ohc=g5EODC5kFoMQ7kNvwHLaW2k&_nc_gid=_rloscR3RmKoyCQ_iWB3kg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afua410rKNyGqUvFL14Ip3iHkbythoilDLDtVTo4YtOZHg&oe=69880ADE&_nc_sid=8b3546",
+      "last_updated": "2026-02-03T18:40:46.611166+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 670987864,
+        "new": 671015001,
+        "timestamp": "2026-02-03T18:40:46.611166+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfcflkkdcWIIF0Jw-pBtsIZ8lMFuLk9C2B4qw4zhijBwDNqFyuYWVJskfi0DK1NXs&_nc_ohc=g5EODC5kFoMQ7kNvwFZgt7I&_nc_gid=aq4T4aP6KuFmaA-4IvBTeg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afso60gw1yrFi2yo5MhmXqx9OHYfigGOREGyuqhNE5yOlA&oe=6987621E&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHNd3pbDxxRuuH72yW_sSk77ApAw_CxTAmS_Dm096MC-gM94yIspWifWNETDiv2PdE&_nc_ohc=g5EODC5kFoMQ7kNvwHLaW2k&_nc_gid=_rloscR3RmKoyCQ_iWB3kg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afua410rKNyGqUvFL14Ip3iHkbythoilDLDtVTo4YtOZHg&oe=69880ADE&_nc_sid=8b3546",
+        "timestamp": "2026-02-03T18:40:46.611166+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-04T01:03:03.849020+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 671015001,
+      "following": 625,
+      "posts": 4007,
+      "profile_pic_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEDAwroCCxHDZm36Q3MG6TC244xnkL9PAzdk56lyzryi_FKS8eIuCSWRWEyVZnm4Is&_nc_ohc=g5EODC5kFoMQ7kNvwFiFyEC&_nc_gid=kT1s3lhA5IadnSpxd5WMRQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvMXxvCoeDkKuF8JPNobfGk5mtpS2uJEgKjnOJokKqS6g&oe=69887B5E&_nc_sid=8b3546",
+      "last_updated": "2026-02-04T01:03:03.849020+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHNd3pbDxxRuuH72yW_sSk77ApAw_CxTAmS_Dm096MC-gM94yIspWifWNETDiv2PdE&_nc_ohc=g5EODC5kFoMQ7kNvwHLaW2k&_nc_gid=_rloscR3RmKoyCQ_iWB3kg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afua410rKNyGqUvFL14Ip3iHkbythoilDLDtVTo4YtOZHg&oe=69880ADE&_nc_sid=8b3546",
+        "new": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEDAwroCCxHDZm36Q3MG6TC244xnkL9PAzdk56lyzryi_FKS8eIuCSWRWEyVZnm4Is&_nc_ohc=g5EODC5kFoMQ7kNvwFiFyEC&_nc_gid=kT1s3lhA5IadnSpxd5WMRQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvMXxvCoeDkKuF8JPNobfGk5mtpS2uJEgKjnOJokKqS6g&oe=69887B5E&_nc_sid=8b3546",
+        "timestamp": "2026-02-04T01:03:03.849020+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-04T19:03:55.270091+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 671031250,
+      "following": 625,
+      "posts": 4008,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG4zPkkW_iPpaMiQazte0Ys43g3laxqA2uELx_EdNNc0N9Lp8wXdDun9uHrYykJitQ&_nc_ohc=g5EODC5kFoMQ7kNvwFaOHk4&_nc_gid=4B3NdU3JtJW4MOhldRE6Vw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvWxOccRic_-7kMQcFg9Ao3WndNSWmD5ojGQBXnVdX6tA&oe=69895C5E&_nc_sid=8b3546",
+      "last_updated": "2026-02-04T19:03:55.270091+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 671015001,
+        "new": 671031250,
+        "timestamp": "2026-02-04T19:03:55.270091+00:00"
+      },
+      "posts": {
+        "old": 4007,
+        "new": 4008,
+        "timestamp": "2026-02-04T19:03:55.270091+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-fra3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEDAwroCCxHDZm36Q3MG6TC244xnkL9PAzdk56lyzryi_FKS8eIuCSWRWEyVZnm4Is&_nc_ohc=g5EODC5kFoMQ7kNvwFiFyEC&_nc_gid=kT1s3lhA5IadnSpxd5WMRQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvMXxvCoeDkKuF8JPNobfGk5mtpS2uJEgKjnOJokKqS6g&oe=69887B5E&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG4zPkkW_iPpaMiQazte0Ys43g3laxqA2uELx_EdNNc0N9Lp8wXdDun9uHrYykJitQ&_nc_ohc=g5EODC5kFoMQ7kNvwFaOHk4&_nc_gid=4B3NdU3JtJW4MOhldRE6Vw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvWxOccRic_-7kMQcFg9Ao3WndNSWmD5ojGQBXnVdX6tA&oe=69895C5E&_nc_sid=8b3546",
+        "timestamp": "2026-02-04T19:03:55.270091+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-05T06:43:30.794322+00:00",
+    "snapshot": {
+      "username": "cristiano",
+      "full_name": "Cristiano Ronaldo",
+      "biography": "",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 671031250,
+      "following": 625,
+      "posts": 4008,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMxIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH44Cefm6ZxEl1gCM7IMNOaw7r23gXiQz_vxs9RjYzZd1txsm5Dnka0t0QDsD65Iq0&_nc_ohc=WZQrAiGUMj0Q7kNvwGl1aqs&_nc_gid=qfxh2nNcQliwDZWh0b7OAQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvhksVFpcO4EJfv77r4_uEdXXjs7IQ3-dm8Xz0LebIxiw&oe=698A051E&_nc_sid=8b3546",
+      "last_updated": "2026-02-05T06:43:30.794322+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/cristiano/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG4zPkkW_iPpaMiQazte0Ys43g3laxqA2uELx_EdNNc0N9Lp8wXdDun9uHrYykJitQ&_nc_ohc=g5EODC5kFoMQ7kNvwFaOHk4&_nc_gid=4B3NdU3JtJW4MOhldRE6Vw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvWxOccRic_-7kMQcFg9Ao3WndNSWmD5ojGQBXnVdX6tA&oe=69895C5E&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/472007201_1142000150877579_994350541752907763_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMxIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH44Cefm6ZxEl1gCM7IMNOaw7r23gXiQz_vxs9RjYzZd1txsm5Dnka0t0QDsD65Iq0&_nc_ohc=WZQrAiGUMj0Q7kNvwGl1aqs&_nc_gid=qfxh2nNcQliwDZWh0b7OAQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfvhksVFpcO4EJfv77r4_uEdXXjs7IQ3-dm8Xz0LebIxiw&oe=698A051E&_nc_sid=8b3546",
+        "timestamp": "2026-02-05T06:43:30.794322+00:00"
+      }
+    }
+  }
+]

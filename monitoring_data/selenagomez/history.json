@@ -1,0 +1,636 @@
+[
+  {
+    "timestamp": "2026-01-18T06:17:01.688131+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415768893,
+      "following": 360,
+      "posts": 2150,
+      "profile_pic_url": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG39AM98YT4xmODdfqzPgH-3EatqV6neNVf1OOKXqPlVXdbkQz9OB8RBJZm8A_Vxa8&_nc_ohc=v4wdEIRUHR8Q7kNvwF_jxvh&_nc_gid=FQpAf9IY5EFq5Wj84CI-VQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrNy4ie5ZiyIF9LKOA5YpOc18EsTfYg9ekt7ACgbwi4tA&oe=69723C0B&_nc_sid=8b3546",
+      "last_updated": "2026-01-18T06:17:01.688131+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {}
+  },
+  {
+    "timestamp": "2026-01-18T12:19:56.867018+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415763791,
+      "following": 360,
+      "posts": 2150,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF-477p9DlRtNqbE4zxEgLoUiZP1DLG1nvZ7RPnQMMSyZkqKPL94A9HhYG6lgFzxIo&_nc_ohc=v4wdEIRUHR8Q7kNvwF_0Mjt&_nc_gid=CVa6VfGEvX7gmIl_w4NUsw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq2EgGDBtcN55HHwyUcPTINY75dvlvfq7bwnFJ2jeKATw&oe=6972AC8B&_nc_sid=8b3546",
+      "last_updated": "2026-01-18T12:19:56.867018+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415768893,
+        "new": 415763791,
+        "timestamp": "2026-01-18T12:19:56.867018+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG39AM98YT4xmODdfqzPgH-3EatqV6neNVf1OOKXqPlVXdbkQz9OB8RBJZm8A_Vxa8&_nc_ohc=v4wdEIRUHR8Q7kNvwF_jxvh&_nc_gid=FQpAf9IY5EFq5Wj84CI-VQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrNy4ie5ZiyIF9LKOA5YpOc18EsTfYg9ekt7ACgbwi4tA&oe=69723C0B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF-477p9DlRtNqbE4zxEgLoUiZP1DLG1nvZ7RPnQMMSyZkqKPL94A9HhYG6lgFzxIo&_nc_ohc=v4wdEIRUHR8Q7kNvwF_0Mjt&_nc_gid=CVa6VfGEvX7gmIl_w4NUsw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq2EgGDBtcN55HHwyUcPTINY75dvlvfq7bwnFJ2jeKATw&oe=6972AC8B&_nc_sid=8b3546",
+        "timestamp": "2026-01-18T12:19:56.867018+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-19T00:59:09.604572+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415764292,
+      "following": 360,
+      "posts": 2150,
+      "profile_pic_url": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGl2KN4nqO1t436WnIxkZBGc1nckH1NOnQX61KY0uWry9EaOQmqlO9cY9rz6n4OcKw&_nc_ohc=v4wdEIRUHR8Q7kNvwGeAENq&_nc_gid=vs80CDLvZy-S9bkbB5ZHbA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfovxBlcFknI2kYepyjkJHKJ0owN4usJ766hHWs2rk1oAg&oe=6973554B&_nc_sid=8b3546",
+      "last_updated": "2026-01-19T00:59:09.604572+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415763791,
+        "new": 415764292,
+        "timestamp": "2026-01-19T00:59:09.604572+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF-477p9DlRtNqbE4zxEgLoUiZP1DLG1nvZ7RPnQMMSyZkqKPL94A9HhYG6lgFzxIo&_nc_ohc=v4wdEIRUHR8Q7kNvwF_0Mjt&_nc_gid=CVa6VfGEvX7gmIl_w4NUsw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq2EgGDBtcN55HHwyUcPTINY75dvlvfq7bwnFJ2jeKATw&oe=6972AC8B&_nc_sid=8b3546",
+        "new": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGl2KN4nqO1t436WnIxkZBGc1nckH1NOnQX61KY0uWry9EaOQmqlO9cY9rz6n4OcKw&_nc_ohc=v4wdEIRUHR8Q7kNvwGeAENq&_nc_gid=vs80CDLvZy-S9bkbB5ZHbA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfovxBlcFknI2kYepyjkJHKJ0owN4usJ766hHWs2rk1oAg&oe=6973554B&_nc_sid=8b3546",
+        "timestamp": "2026-01-19T00:59:09.604572+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-19T06:22:58.490269+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415757259,
+      "following": 360,
+      "posts": 2151,
+      "profile_pic_url": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF0D3ZMe099dUkKAgClX0TW9qmrNaOqaRzDY9UnMBUlyOFiPLuPKOHNLkCOue1p19s&_nc_ohc=v4wdEIRUHR8Q7kNvwG6JPNW&_nc_gid=g_eB9vIBdinDt9kMNpe5RA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpyyKPUHxd1T7NrpRAoJlTtUsZQXvqEpL33FXititJIoA&oe=69738D8B&_nc_sid=8b3546",
+      "last_updated": "2026-01-19T06:22:58.490269+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415764292,
+        "new": 415757259,
+        "timestamp": "2026-01-19T06:22:58.490269+00:00"
+      },
+      "posts": {
+        "old": 2150,
+        "new": 2151,
+        "timestamp": "2026-01-19T06:22:58.490269+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGl2KN4nqO1t436WnIxkZBGc1nckH1NOnQX61KY0uWry9EaOQmqlO9cY9rz6n4OcKw&_nc_ohc=v4wdEIRUHR8Q7kNvwGeAENq&_nc_gid=vs80CDLvZy-S9bkbB5ZHbA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfovxBlcFknI2kYepyjkJHKJ0owN4usJ766hHWs2rk1oAg&oe=6973554B&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF0D3ZMe099dUkKAgClX0TW9qmrNaOqaRzDY9UnMBUlyOFiPLuPKOHNLkCOue1p19s&_nc_ohc=v4wdEIRUHR8Q7kNvwG6JPNW&_nc_gid=g_eB9vIBdinDt9kMNpe5RA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpyyKPUHxd1T7NrpRAoJlTtUsZQXvqEpL33FXititJIoA&oe=69738D8B&_nc_sid=8b3546",
+        "timestamp": "2026-01-19T06:22:58.490269+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T12:24:35.218863+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415739032,
+      "following": 360,
+      "posts": 2151,
+      "profile_pic_url": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG3Yeyewe0ATYzQUwgl_dUMx_8cgVUCqaU4RoJ5UDBsfC63Eykn4FzzTpwRFy-z52A&_nc_ohc=ikTBtYMmQcAQ7kNvwF1rM8o&_nc_gid=hqY0YjOha8xDVMmbW0AoTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpII6C8fSw9nGvPWTK5sbQxXFmJG-3vOF5VNN1eU-5Y8w&oe=69754F8B&_nc_sid=8b3546",
+      "last_updated": "2026-01-20T12:24:35.218863+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415757259,
+        "new": 415739032,
+        "timestamp": "2026-01-20T12:24:35.218863+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF0D3ZMe099dUkKAgClX0TW9qmrNaOqaRzDY9UnMBUlyOFiPLuPKOHNLkCOue1p19s&_nc_ohc=v4wdEIRUHR8Q7kNvwG6JPNW&_nc_gid=g_eB9vIBdinDt9kMNpe5RA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpyyKPUHxd1T7NrpRAoJlTtUsZQXvqEpL33FXititJIoA&oe=69738D8B&_nc_sid=8b3546",
+        "new": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG3Yeyewe0ATYzQUwgl_dUMx_8cgVUCqaU4RoJ5UDBsfC63Eykn4FzzTpwRFy-z52A&_nc_ohc=ikTBtYMmQcAQ7kNvwF1rM8o&_nc_gid=hqY0YjOha8xDVMmbW0AoTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpII6C8fSw9nGvPWTK5sbQxXFmJG-3vOF5VNN1eU-5Y8w&oe=69754F8B&_nc_sid=8b3546",
+        "timestamp": "2026-01-20T12:24:35.218863+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T00:56:42.552439+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415725450,
+      "following": 360,
+      "posts": 2151,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyBpJ9odZ6wbt-hzn4-2NN4UCKsNZKQQBsZjaPzQdHhPdJIS96XdL2eihmX7lgv-A&_nc_ohc=ikTBtYMmQcAQ7kNvwFU4LQl&_nc_gid=Hmk0NZbPESSvUZjTRHzkwA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrchhJ7NiQZcJ-0PYc-nzCJHBBXuy0RSWC4fBLFZQM4bQ&oe=6975F84B&_nc_sid=8b3546",
+      "last_updated": "2026-01-21T00:56:42.552439+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415739032,
+        "new": 415725450,
+        "timestamp": "2026-01-21T00:56:42.552439+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-mia5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG3Yeyewe0ATYzQUwgl_dUMx_8cgVUCqaU4RoJ5UDBsfC63Eykn4FzzTpwRFy-z52A&_nc_ohc=ikTBtYMmQcAQ7kNvwF1rM8o&_nc_gid=hqY0YjOha8xDVMmbW0AoTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpII6C8fSw9nGvPWTK5sbQxXFmJG-3vOF5VNN1eU-5Y8w&oe=69754F8B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyBpJ9odZ6wbt-hzn4-2NN4UCKsNZKQQBsZjaPzQdHhPdJIS96XdL2eihmX7lgv-A&_nc_ohc=ikTBtYMmQcAQ7kNvwFU4LQl&_nc_gid=Hmk0NZbPESSvUZjTRHzkwA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrchhJ7NiQZcJ-0PYc-nzCJHBBXuy0RSWC4fBLFZQM4bQ&oe=6975F84B&_nc_sid=8b3546",
+        "timestamp": "2026-01-21T00:56:42.552439+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-22T12:24:52.265278+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415709891,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3J4JcPBldkS3SKTIH8kb1YrfxnmDeCa1rLcORHMtJD_-AyxWquV0infU2FRrX6NU&_nc_ohc=ikTBtYMmQcAQ7kNvwHOYvTD&_nc_gid=FDGDAsNklhjP64nx0XbSgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpiVQmK991a31vuT38JoVc-nz70idfxwN-Gc3F1zC-Ugw&oe=6977F28B&_nc_sid=8b3546",
+      "last_updated": "2026-01-22T12:24:52.265278+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415725450,
+        "new": 415709891,
+        "timestamp": "2026-01-22T12:24:52.265278+00:00"
+      },
+      "posts": {
+        "old": 2151,
+        "new": 2152,
+        "timestamp": "2026-01-22T12:24:52.265278+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyBpJ9odZ6wbt-hzn4-2NN4UCKsNZKQQBsZjaPzQdHhPdJIS96XdL2eihmX7lgv-A&_nc_ohc=ikTBtYMmQcAQ7kNvwFU4LQl&_nc_gid=Hmk0NZbPESSvUZjTRHzkwA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrchhJ7NiQZcJ-0PYc-nzCJHBBXuy0RSWC4fBLFZQM4bQ&oe=6975F84B&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3J4JcPBldkS3SKTIH8kb1YrfxnmDeCa1rLcORHMtJD_-AyxWquV0infU2FRrX6NU&_nc_ohc=ikTBtYMmQcAQ7kNvwHOYvTD&_nc_gid=FDGDAsNklhjP64nx0XbSgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpiVQmK991a31vuT38JoVc-nz70idfxwN-Gc3F1zC-Ugw&oe=6977F28B&_nc_sid=8b3546",
+        "timestamp": "2026-01-22T12:24:52.265278+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-22T18:17:12.233483+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415714047,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-sin2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEdFd97o4EagHkenShbm0W7WUrLRJEFS_reW7m2yOIBBwaXbxjak2pFE1AMuZDMvBg&_nc_ohc=iHVJUW7c1QEQ7kNvwHdPIxh&_nc_gid=PZIxvKmk_j_2kOdKYZKbfA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1L50WzG5dxwESB-V04AQzG2UxNY10scYnNfJERZLjTw&oe=69782ACB&_nc_sid=8b3546",
+      "last_updated": "2026-01-22T18:17:12.233483+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415709891,
+        "new": 415714047,
+        "timestamp": "2026-01-22T18:17:12.233483+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr8-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3J4JcPBldkS3SKTIH8kb1YrfxnmDeCa1rLcORHMtJD_-AyxWquV0infU2FRrX6NU&_nc_ohc=ikTBtYMmQcAQ7kNvwHOYvTD&_nc_gid=FDGDAsNklhjP64nx0XbSgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpiVQmK991a31vuT38JoVc-nz70idfxwN-Gc3F1zC-Ugw&oe=6977F28B&_nc_sid=8b3546",
+        "new": "https://scontent-sin2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEdFd97o4EagHkenShbm0W7WUrLRJEFS_reW7m2yOIBBwaXbxjak2pFE1AMuZDMvBg&_nc_ohc=iHVJUW7c1QEQ7kNvwHdPIxh&_nc_gid=PZIxvKmk_j_2kOdKYZKbfA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1L50WzG5dxwESB-V04AQzG2UxNY10scYnNfJERZLjTw&oe=69782ACB&_nc_sid=8b3546",
+        "timestamp": "2026-01-22T18:17:12.233483+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-25T06:17:23.921468+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415663508,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-lhr6-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFHO4dUwWjseuJduJ2qqmZPR3PBBUHaCxZTAAZSH4sXlKmVD-1b9P5_u-FOlc785eo&_nc_ohc=iHVJUW7c1QEQ7kNvwFipAMi&_nc_gid=FHG7zjJrsl0YQZbhNjILmw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqLvdIVohLyYkap5IKNbzhz4InWIOETugra2VXURDOyVQ&oe=697B768B&_nc_sid=8b3546",
+      "last_updated": "2026-01-25T06:17:23.921468+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415714047,
+        "new": 415663508,
+        "timestamp": "2026-01-25T06:17:23.921468+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEdFd97o4EagHkenShbm0W7WUrLRJEFS_reW7m2yOIBBwaXbxjak2pFE1AMuZDMvBg&_nc_ohc=iHVJUW7c1QEQ7kNvwHdPIxh&_nc_gid=PZIxvKmk_j_2kOdKYZKbfA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1L50WzG5dxwESB-V04AQzG2UxNY10scYnNfJERZLjTw&oe=69782ACB&_nc_sid=8b3546",
+        "new": "https://scontent-lhr6-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFHO4dUwWjseuJduJ2qqmZPR3PBBUHaCxZTAAZSH4sXlKmVD-1b9P5_u-FOlc785eo&_nc_ohc=iHVJUW7c1QEQ7kNvwFipAMi&_nc_gid=FHG7zjJrsl0YQZbhNjILmw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqLvdIVohLyYkap5IKNbzhz4InWIOETugra2VXURDOyVQ&oe=697B768B&_nc_sid=8b3546",
+        "timestamp": "2026-01-25T06:17:23.921468+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-25T18:15:55.344710+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415671293,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGbSjjweJFJPQAwSsDV2qRF7qXpXOm9ERMYX2s9Y1cEoz7AIwYIFq89QzOn8-J5uBg&_nc_ohc=t150DG8_VWAQ7kNvwHxIOts&_nc_gid=pmhThzE7CThUjyX1_AGnfQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfojOY1ZAN3cfTHYObLeTOaGT8iqBBdzKLvxk8wCz3qZDw&oe=697C1F4B&_nc_sid=8b3546",
+      "last_updated": "2026-01-25T18:15:55.344710+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415663508,
+        "new": 415671293,
+        "timestamp": "2026-01-25T18:15:55.344710+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr6-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFHO4dUwWjseuJduJ2qqmZPR3PBBUHaCxZTAAZSH4sXlKmVD-1b9P5_u-FOlc785eo&_nc_ohc=iHVJUW7c1QEQ7kNvwFipAMi&_nc_gid=FHG7zjJrsl0YQZbhNjILmw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqLvdIVohLyYkap5IKNbzhz4InWIOETugra2VXURDOyVQ&oe=697B768B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGbSjjweJFJPQAwSsDV2qRF7qXpXOm9ERMYX2s9Y1cEoz7AIwYIFq89QzOn8-J5uBg&_nc_ohc=t150DG8_VWAQ7kNvwHxIOts&_nc_gid=pmhThzE7CThUjyX1_AGnfQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfojOY1ZAN3cfTHYObLeTOaGT8iqBBdzKLvxk8wCz3qZDw&oe=697C1F4B&_nc_sid=8b3546",
+        "timestamp": "2026-01-25T18:15:55.344710+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-26T01:00:15.112992+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415663011,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHPhXoxRuXuACvzKnZnzAPkjicy6BboFw2PGHS5jy-gGqXypMhHxcuekG8pXIDkGNg&_nc_ohc=t150DG8_VWAQ7kNvwHzm1KC&_nc_gid=ll01of-E2w9ec2jvex2n4g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoGWbBHHBzJaA1ApM6Bk6Y3tVxN6atHskpK_1Wm1OpgOA&oe=697C8FCB&_nc_sid=8b3546",
+      "last_updated": "2026-01-26T01:00:15.112992+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415671293,
+        "new": 415663011,
+        "timestamp": "2026-01-26T01:00:15.112992+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGbSjjweJFJPQAwSsDV2qRF7qXpXOm9ERMYX2s9Y1cEoz7AIwYIFq89QzOn8-J5uBg&_nc_ohc=t150DG8_VWAQ7kNvwHxIOts&_nc_gid=pmhThzE7CThUjyX1_AGnfQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfojOY1ZAN3cfTHYObLeTOaGT8iqBBdzKLvxk8wCz3qZDw&oe=697C1F4B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHPhXoxRuXuACvzKnZnzAPkjicy6BboFw2PGHS5jy-gGqXypMhHxcuekG8pXIDkGNg&_nc_ohc=t150DG8_VWAQ7kNvwHzm1KC&_nc_gid=ll01of-E2w9ec2jvex2n4g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoGWbBHHBzJaA1ApM6Bk6Y3tVxN6atHskpK_1Wm1OpgOA&oe=697C8FCB&_nc_sid=8b3546",
+        "timestamp": "2026-01-26T01:00:15.112992+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-26T18:20:07.914487+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415646149,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2QG9wbD6aojPXusyYMlHN5AcHvgdDV8Te6EqDHGPI5wxEf0AV0ACkxMgtJ-W5A86fFM&_nc_ohc=t150DG8_VWAQ7kNvwEELoKe&_nc_gid=B_Z3xb3Xe8pQ77uapO-Ujw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrrF4yEvoGYNJxfBKFDZwjCqfkYJdPxB7Tbs2ZQdEJhuQ&oe=697D70CB&_nc_sid=8b3546",
+      "last_updated": "2026-01-26T18:20:07.914487+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415663011,
+        "new": 415646149,
+        "timestamp": "2026-01-26T18:20:07.914487+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHPhXoxRuXuACvzKnZnzAPkjicy6BboFw2PGHS5jy-gGqXypMhHxcuekG8pXIDkGNg&_nc_ohc=t150DG8_VWAQ7kNvwHzm1KC&_nc_gid=ll01of-E2w9ec2jvex2n4g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoGWbBHHBzJaA1ApM6Bk6Y3tVxN6atHskpK_1Wm1OpgOA&oe=697C8FCB&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2QG9wbD6aojPXusyYMlHN5AcHvgdDV8Te6EqDHGPI5wxEf0AV0ACkxMgtJ-W5A86fFM&_nc_ohc=t150DG8_VWAQ7kNvwEELoKe&_nc_gid=B_Z3xb3Xe8pQ77uapO-Ujw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrrF4yEvoGYNJxfBKFDZwjCqfkYJdPxB7Tbs2ZQdEJhuQ&oe=697D70CB&_nc_sid=8b3546",
+        "timestamp": "2026-01-26T18:20:07.914487+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-28T12:25:31.237830+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415622849,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFD2u5wOALlLQ7x816VcrWdgAtb0IwOs1FLBIre2mnymtwoaaeIoN-pNXB3-1NpjWE&_nc_ohc=t150DG8_VWAQ7kNvwEW_cSs&_nc_gid=TgnRVsEmifpUimAQNBOpFw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfopseRwDUpI4Lcr0cm9n_oh1eSUxG-nKXkvtAsXGQfahQ&oe=697FDB8B&_nc_sid=8b3546",
+      "last_updated": "2026-01-28T12:25:31.237830+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415646149,
+        "new": 415622849,
+        "timestamp": "2026-01-28T12:25:31.237830+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=100&_nc_oc=Q6cZ2QG9wbD6aojPXusyYMlHN5AcHvgdDV8Te6EqDHGPI5wxEf0AV0ACkxMgtJ-W5A86fFM&_nc_ohc=t150DG8_VWAQ7kNvwEELoKe&_nc_gid=B_Z3xb3Xe8pQ77uapO-Ujw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrrF4yEvoGYNJxfBKFDZwjCqfkYJdPxB7Tbs2ZQdEJhuQ&oe=697D70CB&_nc_sid=8b3546",
+        "new": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFD2u5wOALlLQ7x816VcrWdgAtb0IwOs1FLBIre2mnymtwoaaeIoN-pNXB3-1NpjWE&_nc_ohc=t150DG8_VWAQ7kNvwEW_cSs&_nc_gid=TgnRVsEmifpUimAQNBOpFw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfopseRwDUpI4Lcr0cm9n_oh1eSUxG-nKXkvtAsXGQfahQ&oe=697FDB8B&_nc_sid=8b3546",
+        "timestamp": "2026-01-28T12:25:31.237830+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-28T18:23:12.062984+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415613087,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGXgah6CYChN7FpBuuLR2sUG0l_uHY49h6YbCja5pV_D93vXafVaJAhGK_dd8TJBCc&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwEj0s_S&_nc_gid=0ULr1wqr6Qk7gM1cFBW4oA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo5cIeUrW85o3NMCDopeORritXbV0sY0rgy1pg7HuxWXg&oe=698013CB&_nc_sid=8b3546",
+      "last_updated": "2026-01-28T18:23:12.062984+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415622849,
+        "new": 415613087,
+        "timestamp": "2026-01-28T18:23:12.062984+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFD2u5wOALlLQ7x816VcrWdgAtb0IwOs1FLBIre2mnymtwoaaeIoN-pNXB3-1NpjWE&_nc_ohc=t150DG8_VWAQ7kNvwEW_cSs&_nc_gid=TgnRVsEmifpUimAQNBOpFw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfopseRwDUpI4Lcr0cm9n_oh1eSUxG-nKXkvtAsXGQfahQ&oe=697FDB8B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGXgah6CYChN7FpBuuLR2sUG0l_uHY49h6YbCja5pV_D93vXafVaJAhGK_dd8TJBCc&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwEj0s_S&_nc_gid=0ULr1wqr6Qk7gM1cFBW4oA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo5cIeUrW85o3NMCDopeORritXbV0sY0rgy1pg7HuxWXg&oe=698013CB&_nc_sid=8b3546",
+        "timestamp": "2026-01-28T18:23:12.062984+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-30T06:34:22.712857+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415593096,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-ord5-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETrGa8Eoch6IRHSyhtEUpwR2jG-NALPKjvdJuAZKghlVV-6ZmjhzRAmgWtSOBJ7jE&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwG9Hw8L&_nc_gid=fKvAFxCrsbksRxUNDowesw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfotpkL_HdWoyPorOiHBpnJmIdP-1uCuTJO9bY4l8IyOHw&oe=69820E0B&_nc_sid=8b3546",
+      "last_updated": "2026-01-30T06:34:22.712857+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415613087,
+        "new": 415593096,
+        "timestamp": "2026-01-30T06:34:22.712857+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGXgah6CYChN7FpBuuLR2sUG0l_uHY49h6YbCja5pV_D93vXafVaJAhGK_dd8TJBCc&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwEj0s_S&_nc_gid=0ULr1wqr6Qk7gM1cFBW4oA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afo5cIeUrW85o3NMCDopeORritXbV0sY0rgy1pg7HuxWXg&oe=698013CB&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETrGa8Eoch6IRHSyhtEUpwR2jG-NALPKjvdJuAZKghlVV-6ZmjhzRAmgWtSOBJ7jE&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwG9Hw8L&_nc_gid=fKvAFxCrsbksRxUNDowesw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfotpkL_HdWoyPorOiHBpnJmIdP-1uCuTJO9bY4l8IyOHw&oe=69820E0B&_nc_sid=8b3546",
+        "timestamp": "2026-01-30T06:34:22.712857+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-31T12:22:32.106079+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415560055,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE6r1V2qn5-kL5zEslh6xWLKOJdkcjfsWT4ogqOVZXzOfuDX0alndWJJ26fUfxmQf4&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwH9Fh07&_nc_gid=21ZdbKm02jPDmmEXVfG61g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsQapGBIct5WRSCoETDr4kzPsRy3rsmPAY2eija9S2WOg&oe=6983D00B&_nc_sid=8b3546",
+      "last_updated": "2026-01-31T12:22:32.106079+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415593096,
+        "new": 415560055,
+        "timestamp": "2026-01-31T12:22:32.106079+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETrGa8Eoch6IRHSyhtEUpwR2jG-NALPKjvdJuAZKghlVV-6ZmjhzRAmgWtSOBJ7jE&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwG9Hw8L&_nc_gid=fKvAFxCrsbksRxUNDowesw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfotpkL_HdWoyPorOiHBpnJmIdP-1uCuTJO9bY4l8IyOHw&oe=69820E0B&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE6r1V2qn5-kL5zEslh6xWLKOJdkcjfsWT4ogqOVZXzOfuDX0alndWJJ26fUfxmQf4&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwH9Fh07&_nc_gid=21ZdbKm02jPDmmEXVfG61g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsQapGBIct5WRSCoETDr4kzPsRy3rsmPAY2eija9S2WOg&oe=6983D00B&_nc_sid=8b3546",
+        "timestamp": "2026-01-31T12:22:32.106079+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-01T01:15:01.121282+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415544395,
+      "following": 360,
+      "posts": 2152,
+      "profile_pic_url": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmjazJFirnQv-rVDM9IBt91CYD2Rhz9jvgdMCtyPJyAPkj3KE-K3txauoaJtDrXFc&_nc_ohc=2xGGOEeUo_EQ7kNvwFsXEQV&_nc_gid=qt_8iCNalgAY-Th8EgET2A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuUMPUCLrYUsejUuwXSP8JzRfKDj7jNXHmUylC3dIvLjQ&oe=698478CB&_nc_sid=8b3546",
+      "last_updated": "2026-02-01T01:15:01.121282+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415560055,
+        "new": 415544395,
+        "timestamp": "2026-02-01T01:15:01.121282+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE6r1V2qn5-kL5zEslh6xWLKOJdkcjfsWT4ogqOVZXzOfuDX0alndWJJ26fUfxmQf4&_nc_ohc=ZzQ1eEQZ6AgQ7kNvwH9Fh07&_nc_gid=21ZdbKm02jPDmmEXVfG61g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsQapGBIct5WRSCoETDr4kzPsRy3rsmPAY2eija9S2WOg&oe=6983D00B&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmjazJFirnQv-rVDM9IBt91CYD2Rhz9jvgdMCtyPJyAPkj3KE-K3txauoaJtDrXFc&_nc_ohc=2xGGOEeUo_EQ7kNvwFsXEQV&_nc_gid=qt_8iCNalgAY-Th8EgET2A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuUMPUCLrYUsejUuwXSP8JzRfKDj7jNXHmUylC3dIvLjQ&oe=698478CB&_nc_sid=8b3546",
+        "timestamp": "2026-02-01T01:15:01.121282+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-01T18:19:15.380283+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415521021,
+      "following": 360,
+      "posts": 2153,
+      "profile_pic_url": "https://scontent-sin11-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin11-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGoWyA2e0BSzWfEYJILphMTbBN1iK94eMI-3SA5qqpmhkS0zQF1hqTWvF2SO-f5L1k&_nc_ohc=2xGGOEeUo_EQ7kNvwEu7rfC&_nc_gid=IVY-Tuf_LMh-26kSkDGISQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftRLmd6p4tcn6Gj8duH5Dflq4uuAYVy5C8AdpNxWkge4g&oe=698559CB&_nc_sid=8b3546",
+      "last_updated": "2026-02-01T18:19:15.380283+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415544395,
+        "new": 415521021,
+        "timestamp": "2026-02-01T18:19:15.380283+00:00"
+      },
+      "posts": {
+        "old": 2152,
+        "new": 2153,
+        "timestamp": "2026-02-01T18:19:15.380283+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmjazJFirnQv-rVDM9IBt91CYD2Rhz9jvgdMCtyPJyAPkj3KE-K3txauoaJtDrXFc&_nc_ohc=2xGGOEeUo_EQ7kNvwFsXEQV&_nc_gid=qt_8iCNalgAY-Th8EgET2A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuUMPUCLrYUsejUuwXSP8JzRfKDj7jNXHmUylC3dIvLjQ&oe=698478CB&_nc_sid=8b3546",
+        "new": "https://scontent-sin11-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin11-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGoWyA2e0BSzWfEYJILphMTbBN1iK94eMI-3SA5qqpmhkS0zQF1hqTWvF2SO-f5L1k&_nc_ohc=2xGGOEeUo_EQ7kNvwEu7rfC&_nc_gid=IVY-Tuf_LMh-26kSkDGISQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftRLmd6p4tcn6Gj8duH5Dflq4uuAYVy5C8AdpNxWkge4g&oe=698559CB&_nc_sid=8b3546",
+        "timestamp": "2026-02-01T18:19:15.380283+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-02T01:07:26.019914+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415513247,
+      "following": 360,
+      "posts": 2153,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgG-B4kjYVlHpMi-0Jkl12kKxLF8ReH4e13VjzuNDQtlR_ESb5uj4A8gkGZX1sIFw&_nc_ohc=2xGGOEeUo_EQ7kNvwEIJo2O&_nc_gid=ZMP2ogmJlhvNLDPtZy2RIA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Aft4cjXpeeWwEyZPcqehVErNPXyUWsnTant2A6KC_btYTw&oe=6985CA4B&_nc_sid=8b3546",
+      "last_updated": "2026-02-02T01:07:26.019914+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415521021,
+        "new": 415513247,
+        "timestamp": "2026-02-02T01:07:26.019914+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin11-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-sin11-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGoWyA2e0BSzWfEYJILphMTbBN1iK94eMI-3SA5qqpmhkS0zQF1hqTWvF2SO-f5L1k&_nc_ohc=2xGGOEeUo_EQ7kNvwEu7rfC&_nc_gid=IVY-Tuf_LMh-26kSkDGISQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AftRLmd6p4tcn6Gj8duH5Dflq4uuAYVy5C8AdpNxWkge4g&oe=698559CB&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgG-B4kjYVlHpMi-0Jkl12kKxLF8ReH4e13VjzuNDQtlR_ESb5uj4A8gkGZX1sIFw&_nc_ohc=2xGGOEeUo_EQ7kNvwEIJo2O&_nc_gid=ZMP2ogmJlhvNLDPtZy2RIA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Aft4cjXpeeWwEyZPcqehVErNPXyUWsnTant2A6KC_btYTw&oe=6985CA4B&_nc_sid=8b3546",
+        "timestamp": "2026-02-02T01:07:26.019914+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-02T06:49:56.363959+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415506591,
+      "following": 360,
+      "posts": 2153,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGEN2RvQHw4Qt3Z4TfDArHF9a8XdgtnnklcZZNMsnU-0JZtbW0DxvdaxuyFvFmX_uk&_nc_ohc=2xGGOEeUo_EQ7kNvwHTJgq5&_nc_gid=iaII38CEH5XqZyeaFiSHdw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuM4Zxvodjxk-3TnPwC0PrMKtjSv56rw53V0g10C9O1JQ&oe=6986028B&_nc_sid=8b3546",
+      "last_updated": "2026-02-02T06:49:56.363959+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415513247,
+        "new": 415506591,
+        "timestamp": "2026-02-02T06:49:56.363959+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEgG-B4kjYVlHpMi-0Jkl12kKxLF8ReH4e13VjzuNDQtlR_ESb5uj4A8gkGZX1sIFw&_nc_ohc=2xGGOEeUo_EQ7kNvwEIJo2O&_nc_gid=ZMP2ogmJlhvNLDPtZy2RIA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Aft4cjXpeeWwEyZPcqehVErNPXyUWsnTant2A6KC_btYTw&oe=6985CA4B&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGEN2RvQHw4Qt3Z4TfDArHF9a8XdgtnnklcZZNMsnU-0JZtbW0DxvdaxuyFvFmX_uk&_nc_ohc=2xGGOEeUo_EQ7kNvwHTJgq5&_nc_gid=iaII38CEH5XqZyeaFiSHdw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuM4Zxvodjxk-3TnPwC0PrMKtjSv56rw53V0g10C9O1JQ&oe=6986028B&_nc_sid=8b3546",
+        "timestamp": "2026-02-02T06:49:56.363959+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-03T01:07:49.076033+00:00",
+    "snapshot": {
+      "username": "selenagomez",
+      "full_name": "Selena Gomez",
+      "biography": "“In The Dark” & “I Said I Love You First...And You Said It Back” Out Now \nFounder @rarebeauty\nFounder/CIO @officialwondermind",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 415490953,
+      "following": 360,
+      "posts": 2153,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGF4tOsd24x_UU7dAFQQUDvGvMYYhU2dH33mCUO7ppiBNM7c9wH_9vgO9LQB8QmF3A&_nc_ohc=2xGGOEeUo_EQ7kNvwGvGrC_&_nc_gid=AnW8kHdrc1M84C-4EdZx9w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfumunrwCqH9v8FLt8Wshy0fVwUaHF86XYf7-cJNrmRZnA&oe=69871BCB&_nc_sid=8b3546",
+      "last_updated": "2026-02-03T01:07:49.076033+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/selenagomez/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 415506591,
+        "new": 415490953,
+        "timestamp": "2026-02-03T01:07:49.076033+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGEN2RvQHw4Qt3Z4TfDArHF9a8XdgtnnklcZZNMsnU-0JZtbW0DxvdaxuyFvFmX_uk&_nc_ohc=2xGGOEeUo_EQ7kNvwHTJgq5&_nc_gid=iaII38CEH5XqZyeaFiSHdw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuM4Zxvodjxk-3TnPwC0PrMKtjSv56rw53V0g10C9O1JQ&oe=6986028B&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/506310332_18609160939019724_3952420009186030627_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDMyLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGF4tOsd24x_UU7dAFQQUDvGvMYYhU2dH33mCUO7ppiBNM7c9wH_9vgO9LQB8QmF3A&_nc_ohc=2xGGOEeUo_EQ7kNvwGvGrC_&_nc_gid=AnW8kHdrc1M84C-4EdZx9w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfumunrwCqH9v8FLt8Wshy0fVwUaHF86XYf7-cJNrmRZnA&oe=69871BCB&_nc_sid=8b3546",
+        "timestamp": "2026-02-03T01:07:49.076033+00:00"
+      }
+    }
+  }
+]

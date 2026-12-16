@@ -1,0 +1,351 @@
+[
+  {
+    "timestamp": "2026-01-18T18:14:47.297730+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281096458,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEtclG2cWMhMP-gm0awinO9Q0CAQKZIuvS4KnpZDGhdXSJ7imBCVmT-Nk-cXa8zZMY&_nc_ohc=kt3Rw9h2HlQQ7kNvwEInEDJ&_nc_gid=5T-vLT_tiSw4-4x902xSTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr_XYiueGOodL337Mk0bpwFqDU1tmzAqtkzivOq-IRfRw&oe=69730C11&_nc_sid=8b3546",
+      "last_updated": "2026-01-18T18:14:47.297730+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {}
+  },
+  {
+    "timestamp": "2026-01-19T12:24:57.057313+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281096365,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEduRXE7Lr10LKTlbamtxmaFzitwYQw92kJBSGNMBxATwq-D25SJldQzFPYNYg_Lyo&_nc_ohc=kt3Rw9h2HlQQ7kNvwF1-Tsh&_nc_gid=XE2yUs6nHh3SECa9aKKMDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1QqHD0jQ4tekdiajJy74j9VQ0gbPMprCt5rqYdrqjbg&oe=6973ED11&_nc_sid=8b3546",
+      "last_updated": "2026-01-19T12:24:57.057313+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281096458,
+        "new": 281096365,
+        "timestamp": "2026-01-19T12:24:57.057313+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-3.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-atl3-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEtclG2cWMhMP-gm0awinO9Q0CAQKZIuvS4KnpZDGhdXSJ7imBCVmT-Nk-cXa8zZMY&_nc_ohc=kt3Rw9h2HlQQ7kNvwEInEDJ&_nc_gid=5T-vLT_tiSw4-4x902xSTw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr_XYiueGOodL337Mk0bpwFqDU1tmzAqtkzivOq-IRfRw&oe=69730C11&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEduRXE7Lr10LKTlbamtxmaFzitwYQw92kJBSGNMBxATwq-D25SJldQzFPYNYg_Lyo&_nc_ohc=kt3Rw9h2HlQQ7kNvwF1-Tsh&_nc_gid=XE2yUs6nHh3SECa9aKKMDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1QqHD0jQ4tekdiajJy74j9VQ0gbPMprCt5rqYdrqjbg&oe=6973ED11&_nc_sid=8b3546",
+        "timestamp": "2026-01-19T12:24:57.057313+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-19T18:17:10.835501+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281095410,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QES72qS576izRtMJJRkX9yvitpyEI1resFgcmUjNA4vF3lew8BLzD9TnS4g2WSIuN8&_nc_ohc=kt3Rw9h2HlQQ7kNvwE10_2M&_nc_gid=zkc_Yv7cuVz2UV8PAJpQhw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfocCe2y9DD5dylKMlpK-ZuSdD5p6jn75RYtnFKGsBEj6A&oe=69745D91&_nc_sid=8b3546",
+      "last_updated": "2026-01-19T18:17:10.835501+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281096365,
+        "new": 281095410,
+        "timestamp": "2026-01-19T18:17:10.835501+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEduRXE7Lr10LKTlbamtxmaFzitwYQw92kJBSGNMBxATwq-D25SJldQzFPYNYg_Lyo&_nc_ohc=kt3Rw9h2HlQQ7kNvwF1-Tsh&_nc_gid=XE2yUs6nHh3SECa9aKKMDw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr1QqHD0jQ4tekdiajJy74j9VQ0gbPMprCt5rqYdrqjbg&oe=6973ED11&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QES72qS576izRtMJJRkX9yvitpyEI1resFgcmUjNA4vF3lew8BLzD9TnS4g2WSIuN8&_nc_ohc=kt3Rw9h2HlQQ7kNvwE10_2M&_nc_gid=zkc_Yv7cuVz2UV8PAJpQhw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfocCe2y9DD5dylKMlpK-ZuSdD5p6jn75RYtnFKGsBEj6A&oe=69745D91&_nc_sid=8b3546",
+        "timestamp": "2026-01-19T18:17:10.835501+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T06:20:51.307231+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281088351,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHqc5UU2OUT40UAwH3SYQDaUHL3dOmFxKT4F_YywC0x258slRmznDhV6MyeMEQSKv8&_nc_ohc=LN0KXI2THHQQ7kNvwGe_kx9&_nc_gid=x_7zz-8LKcQnsuwjDXR0Ng&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrm-sUuByFxwH8anoejkno_5EV_gqJpnOyqMv8c4fNgYg&oe=69750651&_nc_sid=8b3546",
+      "last_updated": "2026-01-20T06:20:51.307231+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281095410,
+        "new": 281088351,
+        "timestamp": "2026-01-20T06:20:51.307231+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QES72qS576izRtMJJRkX9yvitpyEI1resFgcmUjNA4vF3lew8BLzD9TnS4g2WSIuN8&_nc_ohc=kt3Rw9h2HlQQ7kNvwE10_2M&_nc_gid=zkc_Yv7cuVz2UV8PAJpQhw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfocCe2y9DD5dylKMlpK-ZuSdD5p6jn75RYtnFKGsBEj6A&oe=69745D91&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHqc5UU2OUT40UAwH3SYQDaUHL3dOmFxKT4F_YywC0x258slRmznDhV6MyeMEQSKv8&_nc_ohc=LN0KXI2THHQQ7kNvwGe_kx9&_nc_gid=x_7zz-8LKcQnsuwjDXR0Ng&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrm-sUuByFxwH8anoejkno_5EV_gqJpnOyqMv8c4fNgYg&oe=69750651&_nc_sid=8b3546",
+        "timestamp": "2026-01-20T06:20:51.307231+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-22T00:56:07.883621+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281060870,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyZ91v3FX82Lcvn5Tl-OuRVgiyjsl3VN9_h9Lu03yXzvxHQi5Fv1VEB2vVflIRJVQ&_nc_ohc=LN0KXI2THHQQ7kNvwGjMQzT&_nc_gid=gi0kB2VftXnsyLp4TLrxmA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMrypGm68W6g4Sp7feNF4S8STXnt13UHLuAYnqD5HqGg&oe=697738D1&_nc_sid=8b3546",
+      "last_updated": "2026-01-22T00:56:07.883621+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281088351,
+        "new": 281060870,
+        "timestamp": "2026-01-22T00:56:07.883621+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHqc5UU2OUT40UAwH3SYQDaUHL3dOmFxKT4F_YywC0x258slRmznDhV6MyeMEQSKv8&_nc_ohc=LN0KXI2THHQQ7kNvwGe_kx9&_nc_gid=x_7zz-8LKcQnsuwjDXR0Ng&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrm-sUuByFxwH8anoejkno_5EV_gqJpnOyqMv8c4fNgYg&oe=69750651&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyZ91v3FX82Lcvn5Tl-OuRVgiyjsl3VN9_h9Lu03yXzvxHQi5Fv1VEB2vVflIRJVQ&_nc_ohc=LN0KXI2THHQQ7kNvwGjMQzT&_nc_gid=gi0kB2VftXnsyLp4TLrxmA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMrypGm68W6g4Sp7feNF4S8STXnt13UHLuAYnqD5HqGg&oe=697738D1&_nc_sid=8b3546",
+        "timestamp": "2026-01-22T00:56:07.883621+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-24T06:17:10.788581+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281034070,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiYloaw512J7KXAjwWE3BQToi1-gTZ7Q1KJO4Wt0PalzoSp2RWwk6fRHtet5kCmhs&_nc_ohc=tN85cOAxQxAQ7kNvwEug5V3&_nc_gid=Ad6RV7nSEZDa7xlMJ4sJ3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrRP9i2OUHFV_rjaLzBNub4c63-IQdUecHU1_a59BbqTg&oe=697A4C51&_nc_sid=8b3546",
+      "last_updated": "2026-01-24T06:17:10.788581+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281060870,
+        "new": 281034070,
+        "timestamp": "2026-01-24T06:17:10.788581+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHyZ91v3FX82Lcvn5Tl-OuRVgiyjsl3VN9_h9Lu03yXzvxHQi5Fv1VEB2vVflIRJVQ&_nc_ohc=LN0KXI2THHQQ7kNvwGjMQzT&_nc_gid=gi0kB2VftXnsyLp4TLrxmA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMrypGm68W6g4Sp7feNF4S8STXnt13UHLuAYnqD5HqGg&oe=697738D1&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiYloaw512J7KXAjwWE3BQToi1-gTZ7Q1KJO4Wt0PalzoSp2RWwk6fRHtet5kCmhs&_nc_ohc=tN85cOAxQxAQ7kNvwEug5V3&_nc_gid=Ad6RV7nSEZDa7xlMJ4sJ3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrRP9i2OUHFV_rjaLzBNub4c63-IQdUecHU1_a59BbqTg&oe=697A4C51&_nc_sid=8b3546",
+        "timestamp": "2026-01-24T06:17:10.788581+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-24T12:19:41.526778+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 281032274,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3L-lNSlK-9YIrJQD9kTLKtu-GtYm-NEQjfc0m97hyHsOIs3mVzNImkfF848FJVeo&_nc_ohc=tN85cOAxQxAQ7kNvwEcNK5B&_nc_gid=QQ1KG1IcBTvF3SzYMY-OJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMslZ6ZGCmvdjLwdPvo7nF27giEN__WLVlT9xl-AgV0w&oe=697A8491&_nc_sid=8b3546",
+      "last_updated": "2026-01-24T12:19:41.526778+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281034070,
+        "new": 281032274,
+        "timestamp": "2026-01-24T12:19:41.526778+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiYloaw512J7KXAjwWE3BQToi1-gTZ7Q1KJO4Wt0PalzoSp2RWwk6fRHtet5kCmhs&_nc_ohc=tN85cOAxQxAQ7kNvwEug5V3&_nc_gid=Ad6RV7nSEZDa7xlMJ4sJ3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfrRP9i2OUHFV_rjaLzBNub4c63-IQdUecHU1_a59BbqTg&oe=697A4C51&_nc_sid=8b3546",
+        "new": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3L-lNSlK-9YIrJQD9kTLKtu-GtYm-NEQjfc0m97hyHsOIs3mVzNImkfF848FJVeo&_nc_ohc=tN85cOAxQxAQ7kNvwEcNK5B&_nc_gid=QQ1KG1IcBTvF3SzYMY-OJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMslZ6ZGCmvdjLwdPvo7nF27giEN__WLVlT9xl-AgV0w&oe=697A8491&_nc_sid=8b3546",
+        "timestamp": "2026-01-24T12:19:41.526778+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-27T12:24:25.717063+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 280982148,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9AiFnpgsFyAL7xPqclYAFnThpDaelTuJrty_HUnikmz9MW4qGt4PBsaJPiNsDFVQ&_nc_ohc=RWaC_ca7ucoQ7kNvwHbqYGu&_nc_gid=ochPGJnLm_CHqJTUxf69Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrl7Wh4daI4n5dAfbHuejjNghw9t-1jkKK3ou9ypSypbg&oe=697E7911&_nc_sid=8b3546",
+      "last_updated": "2026-01-27T12:24:25.717063+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 281032274,
+        "new": 280982148,
+        "timestamp": "2026-01-27T12:24:25.717063+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-fra5-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-fra5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE3L-lNSlK-9YIrJQD9kTLKtu-GtYm-NEQjfc0m97hyHsOIs3mVzNImkfF848FJVeo&_nc_ohc=tN85cOAxQxAQ7kNvwEcNK5B&_nc_gid=QQ1KG1IcBTvF3SzYMY-OJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpMslZ6ZGCmvdjLwdPvo7nF27giEN__WLVlT9xl-AgV0w&oe=697A8491&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9AiFnpgsFyAL7xPqclYAFnThpDaelTuJrty_HUnikmz9MW4qGt4PBsaJPiNsDFVQ&_nc_ohc=RWaC_ca7ucoQ7kNvwHbqYGu&_nc_gid=ochPGJnLm_CHqJTUxf69Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrl7Wh4daI4n5dAfbHuejjNghw9t-1jkKK3ou9ypSypbg&oe=697E7911&_nc_sid=8b3546",
+        "timestamp": "2026-01-27T12:24:25.717063+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-27T18:22:36.990060+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 280977918,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFMxQofHxYUNM2ChufKA_GCbm-0aAaa59H2VNi_bMkJFh4QdgrUaLrNo_YYf4zzQpg&_nc_ohc=RWaC_ca7ucoQ7kNvwHVhEV4&_nc_gid=AhdG6_0MucKsmw0XVtccKA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq-ubMvrNzgkwLpw9wkiCRXMT9LWvmhKV5FguxZZTZcFw&oe=697EE991&_nc_sid=8b3546",
+      "last_updated": "2026-01-27T18:22:36.990060+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 280982148,
+        "new": 280977918,
+        "timestamp": "2026-01-27T18:22:36.990060+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9AiFnpgsFyAL7xPqclYAFnThpDaelTuJrty_HUnikmz9MW4qGt4PBsaJPiNsDFVQ&_nc_ohc=RWaC_ca7ucoQ7kNvwHbqYGu&_nc_gid=ochPGJnLm_CHqJTUxf69Iw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afrl7Wh4daI4n5dAfbHuejjNghw9t-1jkKK3ou9ypSypbg&oe=697E7911&_nc_sid=8b3546",
+        "new": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFMxQofHxYUNM2ChufKA_GCbm-0aAaa59H2VNi_bMkJFh4QdgrUaLrNo_YYf4zzQpg&_nc_ohc=RWaC_ca7ucoQ7kNvwHVhEV4&_nc_gid=AhdG6_0MucKsmw0XVtccKA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq-ubMvrNzgkwLpw9wkiCRXMT9LWvmhKV5FguxZZTZcFw&oe=697EE991&_nc_sid=8b3546",
+        "timestamp": "2026-01-27T18:22:36.990060+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-01T06:35:45.859311+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 280930430,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHoIztIIVkGJFtxUnoP1rPmGQyJRTI-Q87lUhO_GmWpYTi9Eb5zkucsYymCMZIT2aE&_nc_ohc=hK_DFRGgGxIQ7kNvwE1bJh5&_nc_gid=RUjlNidLOgH_zSUU10HHYQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsP9QdKd9vpb7a8FfUp_WsNs88LEaWzN80YKwfipvjZ4Q&oe=6984D851&_nc_sid=8b3546",
+      "last_updated": "2026-02-01T06:35:45.859311+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 280977918,
+        "new": 280930430,
+        "timestamp": "2026-02-01T06:35:45.859311+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFMxQofHxYUNM2ChufKA_GCbm-0aAaa59H2VNi_bMkJFh4QdgrUaLrNo_YYf4zzQpg&_nc_ohc=RWaC_ca7ucoQ7kNvwHVhEV4&_nc_gid=AhdG6_0MucKsmw0XVtccKA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afq-ubMvrNzgkwLpw9wkiCRXMT9LWvmhKV5FguxZZTZcFw&oe=697EE991&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHoIztIIVkGJFtxUnoP1rPmGQyJRTI-Q87lUhO_GmWpYTi9Eb5zkucsYymCMZIT2aE&_nc_ohc=hK_DFRGgGxIQ7kNvwE1bJh5&_nc_gid=RUjlNidLOgH_zSUU10HHYQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsP9QdKd9vpb7a8FfUp_WsNs88LEaWzN80YKwfipvjZ4Q&oe=6984D851&_nc_sid=8b3546",
+        "timestamp": "2026-02-01T06:35:45.859311+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-01T12:24:34.777378+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 280929753,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFM_G2Mp-AgbNOqCAqrJ72MVnQ1pa4HDc99JJrcVoJNAiEMsHzi94rqS2qU0PQ0J7s&_nc_ohc=hK_DFRGgGxIQ7kNvwECSTH_&_nc_gid=ZYAZ_gcUSwuWyocB6htjEw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuP7OA0TzogqI2kvj4e3d64MF1438pR9YK0_sPvi7KxGA&oe=69851091&_nc_sid=8b3546",
+      "last_updated": "2026-02-01T12:24:34.777378+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 280930430,
+        "new": 280929753,
+        "timestamp": "2026-02-01T12:24:34.777378+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHoIztIIVkGJFtxUnoP1rPmGQyJRTI-Q87lUhO_GmWpYTi9Eb5zkucsYymCMZIT2aE&_nc_ohc=hK_DFRGgGxIQ7kNvwE1bJh5&_nc_gid=RUjlNidLOgH_zSUU10HHYQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsP9QdKd9vpb7a8FfUp_WsNs88LEaWzN80YKwfipvjZ4Q&oe=6984D851&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFM_G2Mp-AgbNOqCAqrJ72MVnQ1pa4HDc99JJrcVoJNAiEMsHzi94rqS2qU0PQ0J7s&_nc_ohc=hK_DFRGgGxIQ7kNvwECSTH_&_nc_gid=ZYAZ_gcUSwuWyocB6htjEw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuP7OA0TzogqI2kvj4e3d64MF1438pR9YK0_sPvi7KxGA&oe=69851091&_nc_sid=8b3546",
+        "timestamp": "2026-02-01T12:24:34.777378+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-05T12:34:49.257850+00:00",
+    "snapshot": {
+      "username": "taylorswift",
+      "full_name": "Taylor Swift",
+      "biography": "And, baby, that’s show business for you. New album The Life of a Showgirl. Available now  ❤️‍🔥",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 280888671,
+      "following": 0,
+      "posts": 701,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/626626039_18625087675054956_4249858978563573242_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHfiJ8_RbVA9IQfBLGHqKB01YAYFSuRRDqmhQj9FmHG_Eah4pe1E_0UkIUpl1RyvEQ&_nc_ohc=EWmf1o4n5SIQ7kNvwG_Q40A&_nc_gid=ql54P0mMQ_3dp5CiK9iY0A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuPkhdtMf1iU3Zu2ySb9IUVWXooLgChaBERLeU-OVMBZQ&oe=698A79F0&_nc_sid=8b3546",
+      "last_updated": "2026-02-05T12:34:49.257850+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/taylorswift/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 280929753,
+        "new": 280888671,
+        "timestamp": "2026-02-05T12:34:49.257850+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/558299267_18598352038054956_7239389867355254960_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFM_G2Mp-AgbNOqCAqrJ72MVnQ1pa4HDc99JJrcVoJNAiEMsHzi94rqS2qU0PQ0J7s&_nc_ohc=hK_DFRGgGxIQ7kNvwECSTH_&_nc_gid=ZYAZ_gcUSwuWyocB6htjEw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuP7OA0TzogqI2kvj4e3d64MF1438pR9YK0_sPvi7KxGA&oe=69851091&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/626626039_18625087675054956_4249858978563573242_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHfiJ8_RbVA9IQfBLGHqKB01YAYFSuRRDqmhQj9FmHG_Eah4pe1E_0UkIUpl1RyvEQ&_nc_ohc=EWmf1o4n5SIQ7kNvwG_Q40A&_nc_gid=ql54P0mMQ_3dp5CiK9iY0A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfuPkhdtMf1iU3Zu2ySb9IUVWXooLgChaBERLeU-OVMBZQ&oe=698A79F0&_nc_sid=8b3546",
+        "timestamp": "2026-02-05T12:34:49.257850+00:00"
+      }
+    }
+  }
+]

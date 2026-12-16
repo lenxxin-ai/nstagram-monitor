@@ -1,0 +1,717 @@
+[
+  {
+    "timestamp": "2025-08-10T03:34:37+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938872,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QErnLcewYXc1WdGn-qJNH62K8DA3ibq3jWtnX6D-gPAXabwNnKcWM6ygury-j2NblI&_nc_ohc=sN5O6rYW_NoQ7kNvwFnHpuZ&_nc_gid=fKlkJLkln-msPCNJKagueA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUOwbdMcXI9bPOe9bZ9nNRJTkQdAgYD8wdCtNE2lkyZkg&oe=689DE7C4&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T03:34:37+00:00",
+      "schema": "v1"
+    },
+    "changes": {}
+  },
+  {
+    "timestamp": "2025-08-10T03:36:29+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938879,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG-ataob5IYyHBNr1eh58IbI98DYpoA5sBV4axukg_dG3l0PawL-XYLMBY6jm-2lt0&_nc_ohc=sN5O6rYW_NoQ7kNvwFCl-OT&_nc_gid=dHEtG5mla92wThiUP20A6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVt3r5uVy9KuXtYsDcXUTjkwaF2-soNrIkbjJLUeyEYpg&oe=689DE7C4&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T03:36:29+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938872,
+        "new": 392938879
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QErnLcewYXc1WdGn-qJNH62K8DA3ibq3jWtnX6D-gPAXabwNnKcWM6ygury-j2NblI&_nc_ohc=sN5O6rYW_NoQ7kNvwFnHpuZ&_nc_gid=fKlkJLkln-msPCNJKagueA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUOwbdMcXI9bPOe9bZ9nNRJTkQdAgYD8wdCtNE2lkyZkg&oe=689DE7C4&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG-ataob5IYyHBNr1eh58IbI98DYpoA5sBV4axukg_dG3l0PawL-XYLMBY6jm-2lt0&_nc_ohc=sN5O6rYW_NoQ7kNvwFCl-OT&_nc_gid=dHEtG5mla92wThiUP20A6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVt3r5uVy9KuXtYsDcXUTjkwaF2-soNrIkbjJLUeyEYpg&oe=689DE7C4&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T03:44:50+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938823,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfadbyy2WSJiu9KY1BsM6HgxEag6K7gTVGHvfb-jiZOeqisnOcal-D2yHT6BedAbM&_nc_ohc=sN5O6rYW_NoQ7kNvwHxURK3&_nc_gid=7YPoULfX0XBteJT3L87fsg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVrjjdrbXifYB0tlRfODC_jH78jTpagEkey3RiqJcXbIA&oe=689DE7C4&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T03:44:50+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938879,
+        "new": 392938823
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QG-ataob5IYyHBNr1eh58IbI98DYpoA5sBV4axukg_dG3l0PawL-XYLMBY6jm-2lt0&_nc_ohc=sN5O6rYW_NoQ7kNvwFCl-OT&_nc_gid=dHEtG5mla92wThiUP20A6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVt3r5uVy9KuXtYsDcXUTjkwaF2-soNrIkbjJLUeyEYpg&oe=689DE7C4&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfadbyy2WSJiu9KY1BsM6HgxEag6K7gTVGHvfb-jiZOeqisnOcal-D2yHT6BedAbM&_nc_ohc=sN5O6rYW_NoQ7kNvwHxURK3&_nc_gid=7YPoULfX0XBteJT3L87fsg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVrjjdrbXifYB0tlRfODC_jH78jTpagEkey3RiqJcXbIA&oe=689DE7C4&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T03:51:36+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938798,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJYB_Pv9Llsyd8x_4ei_MLRfKDsQxQxUkKXFEkI-smTcQbiYO4D2MQrD7OT7_SFAM&_nc_ohc=sN5O6rYW_NoQ7kNvwFNyT7o&_nc_gid=cWrQcMBR6fOk1NiBnhss0A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVfNN02umO5tvWNctwOZ3vlN0Gg_nQzuilAf3wXgQJ1yQ&oe=689DE7C4&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T03:51:36+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938823,
+        "new": 392938798
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEfadbyy2WSJiu9KY1BsM6HgxEag6K7gTVGHvfb-jiZOeqisnOcal-D2yHT6BedAbM&_nc_ohc=sN5O6rYW_NoQ7kNvwHxURK3&_nc_gid=7YPoULfX0XBteJT3L87fsg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVrjjdrbXifYB0tlRfODC_jH78jTpagEkey3RiqJcXbIA&oe=689DE7C4&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJYB_Pv9Llsyd8x_4ei_MLRfKDsQxQxUkKXFEkI-smTcQbiYO4D2MQrD7OT7_SFAM&_nc_ohc=sN5O6rYW_NoQ7kNvwFNyT7o&_nc_gid=cWrQcMBR6fOk1NiBnhss0A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVfNN02umO5tvWNctwOZ3vlN0Gg_nQzuilAf3wXgQJ1yQ&oe=689DE7C4&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T03:52:52+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938795,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDC2JJlHxTmrTHJhCyGxf61orUAkJLYnI-BObkuH96ZOQXkMR22xE8Z5hrCdDZ5LE&_nc_ohc=sN5O6rYW_NoQ7kNvwHr1dvq&_nc_gid=JwfTtTk1kku09blSNG1uJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVTB9nBOZa_fb4zgpRHdQmw82jhFI2RI_pRMO2ZVjSxbg&oe=689DE7C4&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T03:52:52+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938798,
+        "new": 392938795
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFJYB_Pv9Llsyd8x_4ei_MLRfKDsQxQxUkKXFEkI-smTcQbiYO4D2MQrD7OT7_SFAM&_nc_ohc=sN5O6rYW_NoQ7kNvwFNyT7o&_nc_gid=cWrQcMBR6fOk1NiBnhss0A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVfNN02umO5tvWNctwOZ3vlN0Gg_nQzuilAf3wXgQJ1yQ&oe=689DE7C4&_nc_sid=8b3546",
+        "new": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDC2JJlHxTmrTHJhCyGxf61orUAkJLYnI-BObkuH96ZOQXkMR22xE8Z5hrCdDZ5LE&_nc_ohc=sN5O6rYW_NoQ7kNvwHr1dvq&_nc_gid=JwfTtTk1kku09blSNG1uJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVTB9nBOZa_fb4zgpRHdQmw82jhFI2RI_pRMO2ZVjSxbg&oe=689DE7C4&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T06:17:21+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392938067,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzEifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETDQ1uyXvcQyQLs2k5uG2OOQfxhsgx5Q7RaNMUd9enEJ0VkMwzPFSGA49CEAsKh1w&_nc_ohc=sN5O6rYW_NoQ7kNvwEZkHEA&_nc_gid=cMD80FrL9ykqEiqCR7Lqpw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfWhSwGFgRc3T3F6usIFU-3Zjba9wEenaemVixE-OiZiyw&oe=689E2004&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T06:17:21+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938795,
+        "new": 392938067
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr8-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr8-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDC2JJlHxTmrTHJhCyGxf61orUAkJLYnI-BObkuH96ZOQXkMR22xE8Z5hrCdDZ5LE&_nc_ohc=sN5O6rYW_NoQ7kNvwHr1dvq&_nc_gid=JwfTtTk1kku09blSNG1uJQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVTB9nBOZa_fb4zgpRHdQmw82jhFI2RI_pRMO2ZVjSxbg&oe=689DE7C4&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzEifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETDQ1uyXvcQyQLs2k5uG2OOQfxhsgx5Q7RaNMUd9enEJ0VkMwzPFSGA49CEAsKh1w&_nc_ohc=sN5O6rYW_NoQ7kNvwEZkHEA&_nc_gid=cMD80FrL9ykqEiqCR7Lqpw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfWhSwGFgRc3T3F6usIFU-3Zjba9wEenaemVixE-OiZiyw&oe=689E2004&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T12:21:56+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392930566,
+      "following": 174,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-sea1-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sea1-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH1BosKDbqSNZhjxfzaAZ7IO1WDkOgoxsgtrtBHlPS_emMrNPCw4vKFgp8KpMIAW7k&_nc_ohc=sN5O6rYW_NoQ7kNvwH13n7H&_nc_gid=gVmThi5n4kvoBR8mzJsbLw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUSM7cwG40Qt8U3qMs8wFmopTBH-ALrFD7bG7S1l2FtYg&oe=689E5844&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T12:21:56+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392938067,
+        "new": 392930566
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzEifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QETDQ1uyXvcQyQLs2k5uG2OOQfxhsgx5Q7RaNMUd9enEJ0VkMwzPFSGA49CEAsKh1w&_nc_ohc=sN5O6rYW_NoQ7kNvwEZkHEA&_nc_gid=cMD80FrL9ykqEiqCR7Lqpw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfWhSwGFgRc3T3F6usIFU-3Zjba9wEenaemVixE-OiZiyw&oe=689E2004&_nc_sid=8b3546",
+        "new": "https://scontent-sea1-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sea1-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH1BosKDbqSNZhjxfzaAZ7IO1WDkOgoxsgtrtBHlPS_emMrNPCw4vKFgp8KpMIAW7k&_nc_ohc=sN5O6rYW_NoQ7kNvwH13n7H&_nc_gid=gVmThi5n4kvoBR8mzJsbLw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUSM7cwG40Qt8U3qMs8wFmopTBH-ALrFD7bG7S1l2FtYg&oe=689E5844&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T12:49:42+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392930891,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH4v8jTthHOfE6M5fT7PDzNlrt1nUxpa2TpWo5htS4kcu9ibGT26upHv4pJbOGnwKk&_nc_ohc=sN5O6rYW_NoQ7kNvwHyL2jl&_nc_gid=p1SoyNawrIyONDEB7Pom4A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX3oMQAFjsDMG8fGfyW1-xNo4ycrE66S9iSh7CFbahomg&oe=689E5844&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T12:49:42+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392930566,
+        "new": 392930891
+      },
+      "following": {
+        "old": 174,
+        "new": 175
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sea1-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sea1-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH1BosKDbqSNZhjxfzaAZ7IO1WDkOgoxsgtrtBHlPS_emMrNPCw4vKFgp8KpMIAW7k&_nc_ohc=sN5O6rYW_NoQ7kNvwH13n7H&_nc_gid=gVmThi5n4kvoBR8mzJsbLw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUSM7cwG40Qt8U3qMs8wFmopTBH-ALrFD7bG7S1l2FtYg&oe=689E5844&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH4v8jTthHOfE6M5fT7PDzNlrt1nUxpa2TpWo5htS4kcu9ibGT26upHv4pJbOGnwKk&_nc_ohc=sN5O6rYW_NoQ7kNvwHyL2jl&_nc_gid=p1SoyNawrIyONDEB7Pom4A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX3oMQAFjsDMG8fGfyW1-xNo4ycrE66S9iSh7CFbahomg&oe=689E5844&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T12:54:59+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392930960,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH7rEqHf6FgLj1xNEq19xRBoAOtK7y2IIS8eiOuryu5aLWR0EbntPXqdkWQVyIVbBw&_nc_ohc=sN5O6rYW_NoQ7kNvwFnINR-&_nc_gid=bQM0rVhd0X6Z7lFMmlLV9w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVXD00TUtlsgsfT2pW_VbW52gf-XlY63_uVMO4wgAQvpw&oe=689E5844&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T12:54:59+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392930891,
+        "new": 392930960
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH4v8jTthHOfE6M5fT7PDzNlrt1nUxpa2TpWo5htS4kcu9ibGT26upHv4pJbOGnwKk&_nc_ohc=sN5O6rYW_NoQ7kNvwHyL2jl&_nc_gid=p1SoyNawrIyONDEB7Pom4A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX3oMQAFjsDMG8fGfyW1-xNo4ycrE66S9iSh7CFbahomg&oe=689E5844&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH7rEqHf6FgLj1xNEq19xRBoAOtK7y2IIS8eiOuryu5aLWR0EbntPXqdkWQVyIVbBw&_nc_ohc=sN5O6rYW_NoQ7kNvwFnINR-&_nc_gid=bQM0rVhd0X6Z7lFMmlLV9w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVXD00TUtlsgsfT2pW_VbW52gf-XlY63_uVMO4wgAQvpw&oe=689E5844&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T12:57:39+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392930986,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-lhr6-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEoce6Yg_XlezqJBtuhUoDqewuYf5vwOm0xK-9MkGRQ-kpV-vEKl7bJ9uV5LxxzLHM&_nc_ohc=sN5O6rYW_NoQ7kNvwE0SSbA&_nc_gid=-h_0CLonC0BE8yZlhh3fPw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX8QfioW5Ipooo10QzCiW_1bCErTb3l4vXLf34Wv89hSA&oe=689E5844&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T12:57:39+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392930960,
+        "new": 392930986
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QH7rEqHf6FgLj1xNEq19xRBoAOtK7y2IIS8eiOuryu5aLWR0EbntPXqdkWQVyIVbBw&_nc_ohc=sN5O6rYW_NoQ7kNvwFnINR-&_nc_gid=bQM0rVhd0X6Z7lFMmlLV9w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfVXD00TUtlsgsfT2pW_VbW52gf-XlY63_uVMO4wgAQvpw&oe=689E5844&_nc_sid=8b3546",
+        "new": "https://scontent-lhr6-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEoce6Yg_XlezqJBtuhUoDqewuYf5vwOm0xK-9MkGRQ-kpV-vEKl7bJ9uV5LxxzLHM&_nc_ohc=sN5O6rYW_NoQ7kNvwE0SSbA&_nc_gid=-h_0CLonC0BE8yZlhh3fPw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX8QfioW5Ipooo10QzCiW_1bCErTb3l4vXLf34Wv89hSA&oe=689E5844&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T14:55:34+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392932549,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHE1moOjnNbSG9vBesLhgFfDH6SWNB1738kiqUZ_oCiMgoTAhMYiKjIBeTmlzii3z8&_nc_ohc=sN5O6rYW_NoQ7kNvwFM0KCV&_nc_gid=LR3uzD-0O7WgxkKz5hXfXA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXiFT_5RSEiVBCfhP5IYtIQzu90L5y3gE7U32ECY7E0_w&oe=689E9084&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T14:55:34+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392930986,
+        "new": 392932549
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-lhr6-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEoce6Yg_XlezqJBtuhUoDqewuYf5vwOm0xK-9MkGRQ-kpV-vEKl7bJ9uV5LxxzLHM&_nc_ohc=sN5O6rYW_NoQ7kNvwE0SSbA&_nc_gid=-h_0CLonC0BE8yZlhh3fPw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX8QfioW5Ipooo10QzCiW_1bCErTb3l4vXLf34Wv89hSA&oe=689E5844&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHE1moOjnNbSG9vBesLhgFfDH6SWNB1738kiqUZ_oCiMgoTAhMYiKjIBeTmlzii3z8&_nc_ohc=sN5O6rYW_NoQ7kNvwFM0KCV&_nc_gid=LR3uzD-0O7WgxkKz5hXfXA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXiFT_5RSEiVBCfhP5IYtIQzu90L5y3gE7U32ECY7E0_w&oe=689E9084&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T14:57:17+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392932577,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHSOEHjRcbd6_ekCtWllzhEjWxH67RZzV95pXkVuKz3js7jnsI8h9XyV1U9aQ3fp5c&_nc_ohc=sN5O6rYW_NoQ7kNvwGNeh02&_nc_gid=MEGUyl1HkwPCOCeR_1rv3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUafso3-wrBgOw_n1P89zD8QSbsQ-7kY-Ru1RsIBWnKBQ&oe=689E9084&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T14:57:17+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392932549,
+        "new": 392932577
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHE1moOjnNbSG9vBesLhgFfDH6SWNB1738kiqUZ_oCiMgoTAhMYiKjIBeTmlzii3z8&_nc_ohc=sN5O6rYW_NoQ7kNvwFM0KCV&_nc_gid=LR3uzD-0O7WgxkKz5hXfXA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXiFT_5RSEiVBCfhP5IYtIQzu90L5y3gE7U32ECY7E0_w&oe=689E9084&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHSOEHjRcbd6_ekCtWllzhEjWxH67RZzV95pXkVuKz3js7jnsI8h9XyV1U9aQ3fp5c&_nc_ohc=sN5O6rYW_NoQ7kNvwGNeh02&_nc_gid=MEGUyl1HkwPCOCeR_1rv3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUafso3-wrBgOw_n1P89zD8QSbsQ-7kY-Ru1RsIBWnKBQ&oe=689E9084&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T15:03:04+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392932660,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5gFq5FPaVEDd-Qga-Cc-W-b2JDQNl724aHIY4LM8bwxzZPyuajh_xOUH0237S2Ls&_nc_ohc=sN5O6rYW_NoQ7kNvwHnNfgO&_nc_gid=M5aq4QprGalZKzHZ4tHv3A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX9i_y_XxMXzPvVARVUO16kb-1tMX3G6XdntEDlWce3EQ&oe=689E9084&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T15:03:04+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392932577,
+        "new": 392932660
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHSOEHjRcbd6_ekCtWllzhEjWxH67RZzV95pXkVuKz3js7jnsI8h9XyV1U9aQ3fp5c&_nc_ohc=sN5O6rYW_NoQ7kNvwGNeh02&_nc_gid=MEGUyl1HkwPCOCeR_1rv3Q&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUafso3-wrBgOw_n1P89zD8QSbsQ-7kY-Ru1RsIBWnKBQ&oe=689E9084&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5gFq5FPaVEDd-Qga-Cc-W-b2JDQNl724aHIY4LM8bwxzZPyuajh_xOUH0237S2Ls&_nc_ohc=sN5O6rYW_NoQ7kNvwHnNfgO&_nc_gid=M5aq4QprGalZKzHZ4tHv3A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX9i_y_XxMXzPvVARVUO16kb-1tMX3G6XdntEDlWce3EQ&oe=689E9084&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T15:32:22+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392937860,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://instagram.fsgn2-9.fna.fbcdn.net/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=instagram.fsgn2-9.fna.fbcdn.net&_nc_cat=1&_nc_oc=Q6cZ2QE98eiI8pglD7Z_INiULAErvOoBne8S76UmOFSIZKVChyeS4zYncj71Dd7nn7F8c5k&_nc_ohc=sN5O6rYW_NoQ7kNvwGQX-IN&_nc_gid=OxUhkn5xbejVT6j6mISvFA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXn_N66yfMaZFpkKSmPKsPXAm90U-j3HZSrt7AcUU2q4g&oe=689E9084&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T15:32:22+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392932660,
+        "new": 392937860
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QE5gFq5FPaVEDd-Qga-Cc-W-b2JDQNl724aHIY4LM8bwxzZPyuajh_xOUH0237S2Ls&_nc_ohc=sN5O6rYW_NoQ7kNvwHnNfgO&_nc_gid=M5aq4QprGalZKzHZ4tHv3A&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfX9i_y_XxMXzPvVARVUO16kb-1tMX3G6XdntEDlWce3EQ&oe=689E9084&_nc_sid=8b3546",
+        "new": "https://instagram.fsgn2-9.fna.fbcdn.net/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=instagram.fsgn2-9.fna.fbcdn.net&_nc_cat=1&_nc_oc=Q6cZ2QE98eiI8pglD7Z_INiULAErvOoBne8S76UmOFSIZKVChyeS4zYncj71Dd7nn7F8c5k&_nc_ohc=sN5O6rYW_NoQ7kNvwGQX-IN&_nc_gid=OxUhkn5xbejVT6j6mISvFA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXn_N66yfMaZFpkKSmPKsPXAm90U-j3HZSrt7AcUU2q4g&oe=689E9084&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-10T23:52:54+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "givin’ it some thought",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 392930049,
+      "following": 175,
+      "posts": 8133,
+      "profile_pic_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEpkiVvvvacabRwzDifnz2vM2Jdx21lX_O5bnDu_NMFRYfpCAsQKrI_MUMYz9Iq5-8&_nc_ohc=kkrvQ3O_cqYQ7kNvwGfAXhj&_nc_gid=CKunSM6B18vbLIgz36Qglg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUniDCwPyM5XlkoK3jaarxEP6OkCredne-2E1TbaMr7Uw&oe=689F0104&_nc_sid=8b3546",
+      "last_updated": "2025-08-10T23:52:54+00:00",
+      "schema": "v1"
+    },
+    "changes": {
+      "followers": {
+        "old": 392937860,
+        "new": 392930049
+      },
+      "profile_pic_url": {
+        "old": "https://instagram.fsgn2-9.fna.fbcdn.net/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=instagram.fsgn2-9.fna.fbcdn.net&_nc_cat=1&_nc_oc=Q6cZ2QE98eiI8pglD7Z_INiULAErvOoBne8S76UmOFSIZKVChyeS4zYncj71Dd7nn7F8c5k&_nc_ohc=sN5O6rYW_NoQ7kNvwGQX-IN&_nc_gid=OxUhkn5xbejVT6j6mISvFA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXn_N66yfMaZFpkKSmPKsPXAm90U-j3HZSrt7AcUU2q4g&oe=689E9084&_nc_sid=8b3546",
+        "new": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEpkiVvvvacabRwzDifnz2vM2Jdx21lX_O5bnDu_NMFRYfpCAsQKrI_MUMYz9Iq5-8&_nc_ohc=kkrvQ3O_cqYQ7kNvwGfAXhj&_nc_gid=CKunSM6B18vbLIgz36Qglg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUniDCwPyM5XlkoK3jaarxEP6OkCredne-2E1TbaMr7Uw&oe=689F0104&_nc_sid=8b3546"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-17T15:57:01.341593+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipper ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390965268,
+      "following": 283,
+      "posts": 8281,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmyNtwv0hWjYjHWJn2DLX2HhEkXIqukZJODXL-b3hT7aOMEXIU3_XD6oR_o4PlzPc&_nc_ohc=Sp29A0E_KhkQ7kNvwHFKEvC&_nc_gid=znWKHu204Q6jU1R5gWoSBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afppus2u6wKsSTnP1UbVN2geIw1JDeiCNJvqsUCV9B-2Vw&oe=69718084&_nc_sid=8b3546",
+      "last_updated": "2026-01-17T15:57:01.341593+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "biography": {
+        "old": "givin’ it some thought",
+        "new": "Artist, family man, tequila sipper ~ not in that order 🤎🥃",
+        "timestamp": "2026-01-17T15:57:01.341593+00:00"
+      },
+      "followers": {
+        "old": 392930049,
+        "new": 390965268,
+        "timestamp": "2026-01-17T15:57:01.341593+00:00"
+      },
+      "following": {
+        "old": 175,
+        "new": 283,
+        "timestamp": "2026-01-17T15:57:01.341593+00:00"
+      },
+      "posts": {
+        "old": 8133,
+        "new": 8281,
+        "timestamp": "2026-01-17T15:57:01.341593+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEpkiVvvvacabRwzDifnz2vM2Jdx21lX_O5bnDu_NMFRYfpCAsQKrI_MUMYz9Iq5-8&_nc_ohc=kkrvQ3O_cqYQ7kNvwGfAXhj&_nc_gid=CKunSM6B18vbLIgz36Qglg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfUniDCwPyM5XlkoK3jaarxEP6OkCredne-2E1TbaMr7Uw&oe=689F0104&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmyNtwv0hWjYjHWJn2DLX2HhEkXIqukZJODXL-b3hT7aOMEXIU3_XD6oR_o4PlzPc&_nc_ohc=Sp29A0E_KhkQ7kNvwHFKEvC&_nc_gid=znWKHu204Q6jU1R5gWoSBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afppus2u6wKsSTnP1UbVN2geIw1JDeiCNJvqsUCV9B-2Vw&oe=69718084&_nc_sid=8b3546",
+        "timestamp": "2026-01-17T15:57:01.341593+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-17T18:14:49.069384+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipper ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390964293,
+      "following": 283,
+      "posts": 8281,
+      "profile_pic_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDy0jsVxt8lfSI94CW0yxMDqXfD3w8Y0E-2VMWB8qfypcqwdz6BiMpu7kZpmX1YIo&_nc_ohc=Sp29A0E_KhkQ7kNvwHwDtVJ&_nc_gid=RTKRYYkqjGM8W1wizktz2w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr7Y7KzOUuoR_vQGWmLgz0IHJPfWzClG6JrfLYLGiYj-Q&oe=6971B8C4&_nc_sid=8b3546",
+      "last_updated": "2026-01-17T18:14:49.069384+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390965268,
+        "new": 390964293,
+        "timestamp": "2026-01-17T18:14:49.069384+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEmyNtwv0hWjYjHWJn2DLX2HhEkXIqukZJODXL-b3hT7aOMEXIU3_XD6oR_o4PlzPc&_nc_ohc=Sp29A0E_KhkQ7kNvwHFKEvC&_nc_gid=znWKHu204Q6jU1R5gWoSBg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afppus2u6wKsSTnP1UbVN2geIw1JDeiCNJvqsUCV9B-2Vw&oe=69718084&_nc_sid=8b3546",
+        "new": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDy0jsVxt8lfSI94CW0yxMDqXfD3w8Y0E-2VMWB8qfypcqwdz6BiMpu7kZpmX1YIo&_nc_ohc=Sp29A0E_KhkQ7kNvwHwDtVJ&_nc_gid=RTKRYYkqjGM8W1wizktz2w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr7Y7KzOUuoR_vQGWmLgz0IHJPfWzClG6JrfLYLGiYj-Q&oe=6971B8C4&_nc_sid=8b3546",
+        "timestamp": "2026-01-17T18:14:49.069384+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-18T00:59:38.302754+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipper ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390943986,
+      "following": 283,
+      "posts": 8281,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1q7KWS5qNW91HWb0TXy2kcOQcmS8A3C6FgvWHx458tSBEakJgcmV3_WritYiea50&_nc_ohc=Sp29A0E_KhkQ7kNvwFjW3fQ&_nc_gid=-oAKFNt8Ika0hFbS1Lp4GA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr_BDRPShruAjVqW_X6NBZB2eWkOlJDeIX1MDy7B0X5Mg&oe=6971F104&_nc_sid=8b3546",
+      "last_updated": "2026-01-18T00:59:38.302754+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390964293,
+        "new": 390943986,
+        "timestamp": "2026-01-18T00:59:38.302754+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-ord5-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFDy0jsVxt8lfSI94CW0yxMDqXfD3w8Y0E-2VMWB8qfypcqwdz6BiMpu7kZpmX1YIo&_nc_ohc=Sp29A0E_KhkQ7kNvwHwDtVJ&_nc_gid=RTKRYYkqjGM8W1wizktz2w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr7Y7KzOUuoR_vQGWmLgz0IHJPfWzClG6JrfLYLGiYj-Q&oe=6971B8C4&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1q7KWS5qNW91HWb0TXy2kcOQcmS8A3C6FgvWHx458tSBEakJgcmV3_WritYiea50&_nc_ohc=Sp29A0E_KhkQ7kNvwFjW3fQ&_nc_gid=-oAKFNt8Ika0hFbS1Lp4GA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr_BDRPShruAjVqW_X6NBZB2eWkOlJDeIX1MDy7B0X5Mg&oe=6971F104&_nc_sid=8b3546",
+        "timestamp": "2026-01-18T00:59:38.302754+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-20T18:20:38.918991+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390967393,
+      "following": 282,
+      "posts": 8285,
+      "profile_pic_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGFY0TBFIZ7sfjNupX9ho5gGN44IxwpKwLcl3iaOcXJxyTSom_zkktRhiWLGqAybng&_nc_ohc=LOhCoZ5T3gIQ7kNvwFN0_Kw&_nc_gid=wNizLgfftPBDewRsFw2H3w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpWB80rbrKVWa_Pz-zu98JKgzBXG3mz4KPFzUVVQk_JeA&oe=6975AD44&_nc_sid=8b3546",
+      "last_updated": "2026-01-20T18:20:38.918991+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "biography": {
+        "old": "Artist, family man, tequila sipper ~ not in that order 🤎🥃",
+        "new": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+        "timestamp": "2026-01-20T18:20:38.918991+00:00"
+      },
+      "followers": {
+        "old": 390943986,
+        "new": 390967393,
+        "timestamp": "2026-01-20T18:20:38.918991+00:00"
+      },
+      "following": {
+        "old": 283,
+        "new": 282,
+        "timestamp": "2026-01-20T18:20:38.918991+00:00"
+      },
+      "posts": {
+        "old": 8281,
+        "new": 8285,
+        "timestamp": "2026-01-20T18:20:38.918991+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF1q7KWS5qNW91HWb0TXy2kcOQcmS8A3C6FgvWHx458tSBEakJgcmV3_WritYiea50&_nc_ohc=Sp29A0E_KhkQ7kNvwFjW3fQ&_nc_gid=-oAKFNt8Ika0hFbS1Lp4GA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afr_BDRPShruAjVqW_X6NBZB2eWkOlJDeIX1MDy7B0X5Mg&oe=6971F104&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGFY0TBFIZ7sfjNupX9ho5gGN44IxwpKwLcl3iaOcXJxyTSom_zkktRhiWLGqAybng&_nc_ohc=LOhCoZ5T3gIQ7kNvwFN0_Kw&_nc_gid=wNizLgfftPBDewRsFw2H3w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpWB80rbrKVWa_Pz-zu98JKgzBXG3mz4KPFzUVVQk_JeA&oe=6975AD44&_nc_sid=8b3546",
+        "timestamp": "2026-01-20T18:20:38.918991+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-21T18:29:08.993682+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390983386,
+      "following": 282,
+      "posts": 8285,
+      "profile_pic_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEyP2EI2o5zeAXMIizU0H-DzmJelnLbU6NPIerMdwZpLT1tyXzccU1M0f0l20RIOpI&_nc_ohc=LOhCoZ5T3gIQ7kNvwFQ2ogw&_nc_gid=rqonGRpxk8GB8b0d8zDFgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqHdrtmlfH47KL5CiWH-W8_D0p7ZQeL3bKvhofUyrs6sA&oe=6976FEC4&_nc_sid=8b3546",
+      "last_updated": "2026-01-21T18:29:08.993682+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390967393,
+        "new": 390983386,
+        "timestamp": "2026-01-21T18:29:08.993682+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QGFY0TBFIZ7sfjNupX9ho5gGN44IxwpKwLcl3iaOcXJxyTSom_zkktRhiWLGqAybng&_nc_ohc=LOhCoZ5T3gIQ7kNvwFN0_Kw&_nc_gid=wNizLgfftPBDewRsFw2H3w&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfpWB80rbrKVWa_Pz-zu98JKgzBXG3mz4KPFzUVVQk_JeA&oe=6975AD44&_nc_sid=8b3546",
+        "new": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEyP2EI2o5zeAXMIizU0H-DzmJelnLbU6NPIerMdwZpLT1tyXzccU1M0f0l20RIOpI&_nc_ohc=LOhCoZ5T3gIQ7kNvwFQ2ogw&_nc_gid=rqonGRpxk8GB8b0d8zDFgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqHdrtmlfH47KL5CiWH-W8_D0p7ZQeL3bKvhofUyrs6sA&oe=6976FEC4&_nc_sid=8b3546",
+        "timestamp": "2026-01-21T18:29:08.993682+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-24T00:53:39.124156+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 391007896,
+      "following": 284,
+      "posts": 8286,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHaegxqVydviLJ8Sf5THrdOpwc1ot2XMDjaQW0qLpjbNvYSJYRylUQl6s_aTnKpGXI&_nc_ohc=ycMl3G5wZYYQ7kNvwG0B_sZ&_nc_gid=x9ZwCXBOlMfWLT1-lq29tg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afqh4rbDFuEnSt89K7t-OdHR_2jWeeOypmtXGvYhK5XaIg&oe=6979DA04&_nc_sid=8b3546",
+      "last_updated": "2026-01-24T00:53:39.124156+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390983386,
+        "new": 391007896,
+        "timestamp": "2026-01-24T00:53:39.124156+00:00"
+      },
+      "following": {
+        "old": 282,
+        "new": 284,
+        "timestamp": "2026-01-24T00:53:39.124156+00:00"
+      },
+      "posts": {
+        "old": 8285,
+        "new": 8286,
+        "timestamp": "2026-01-24T00:53:39.124156+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-atl3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QEyP2EI2o5zeAXMIizU0H-DzmJelnLbU6NPIerMdwZpLT1tyXzccU1M0f0l20RIOpI&_nc_ohc=LOhCoZ5T3gIQ7kNvwFQ2ogw&_nc_gid=rqonGRpxk8GB8b0d8zDFgw&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfqHdrtmlfH47KL5CiWH-W8_D0p7ZQeL3bKvhofUyrs6sA&oe=6976FEC4&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHaegxqVydviLJ8Sf5THrdOpwc1ot2XMDjaQW0qLpjbNvYSJYRylUQl6s_aTnKpGXI&_nc_ohc=ycMl3G5wZYYQ7kNvwG0B_sZ&_nc_gid=x9ZwCXBOlMfWLT1-lq29tg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afqh4rbDFuEnSt89K7t-OdHR_2jWeeOypmtXGvYhK5XaIg&oe=6979DA04&_nc_sid=8b3546",
+        "timestamp": "2026-01-24T00:53:39.124156+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-25T01:01:09.154728+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390994719,
+      "following": 287,
+      "posts": 8286,
+      "profile_pic_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9YguA24jokcZtMKYXzQ-xF8qpcjoUnAOpkkd4DC6EMeZ1sKWkLuK-GHd-uzx-B44&_nc_ohc=ycMl3G5wZYYQ7kNvwE7NG4E&_nc_gid=Upggeq3GwnXEYJHHJ8TmZA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoP9YDRpDEZ-cHRPlSXBhLfMo1Yib51biTrv_pW_4YZsA&oe=697B2B84&_nc_sid=8b3546",
+      "last_updated": "2026-01-25T01:01:09.154728+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 391007896,
+        "new": 390994719,
+        "timestamp": "2026-01-25T01:01:09.154728+00:00"
+      },
+      "following": {
+        "old": 284,
+        "new": 287,
+        "timestamp": "2026-01-25T01:01:09.154728+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QHaegxqVydviLJ8Sf5THrdOpwc1ot2XMDjaQW0qLpjbNvYSJYRylUQl6s_aTnKpGXI&_nc_ohc=ycMl3G5wZYYQ7kNvwG0B_sZ&_nc_gid=x9ZwCXBOlMfWLT1-lq29tg&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afqh4rbDFuEnSt89K7t-OdHR_2jWeeOypmtXGvYhK5XaIg&oe=6979DA04&_nc_sid=8b3546",
+        "new": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9YguA24jokcZtMKYXzQ-xF8qpcjoUnAOpkkd4DC6EMeZ1sKWkLuK-GHd-uzx-B44&_nc_ohc=ycMl3G5wZYYQ7kNvwE7NG4E&_nc_gid=Upggeq3GwnXEYJHHJ8TmZA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoP9YDRpDEZ-cHRPlSXBhLfMo1Yib51biTrv_pW_4YZsA&oe=697B2B84&_nc_sid=8b3546",
+        "timestamp": "2026-01-25T01:01:09.154728+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-26T06:22:19.558373+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390996297,
+      "following": 288,
+      "posts": 8286,
+      "profile_pic_url": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiEs2HrXIsHisPMdlXcQ8ObZa9JuMj8HuxOI8NvIiwMIsVleK00EfwBgFrnNxJg58&_nc_ohc=H4NpRmnYhqgQ7kNvwEezVsb&_nc_gid=7ZWrpgL6jR0tGPGPYo5DQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDgaaLt_cnGrMsDEGat7nzVAtGCcnk-Lt5ejBVASDuJg&oe=697CED84&_nc_sid=8b3546",
+      "last_updated": "2026-01-26T06:22:19.558373+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390994719,
+        "new": 390996297,
+        "timestamp": "2026-01-26T06:22:19.558373+00:00"
+      },
+      "following": {
+        "old": 287,
+        "new": 288,
+        "timestamp": "2026-01-26T06:22:19.558373+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-iad3-2.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QF9YguA24jokcZtMKYXzQ-xF8qpcjoUnAOpkkd4DC6EMeZ1sKWkLuK-GHd-uzx-B44&_nc_ohc=ycMl3G5wZYYQ7kNvwE7NG4E&_nc_gid=Upggeq3GwnXEYJHHJ8TmZA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoP9YDRpDEZ-cHRPlSXBhLfMo1Yib51biTrv_pW_4YZsA&oe=697B2B84&_nc_sid=8b3546",
+        "new": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiEs2HrXIsHisPMdlXcQ8ObZa9JuMj8HuxOI8NvIiwMIsVleK00EfwBgFrnNxJg58&_nc_ohc=H4NpRmnYhqgQ7kNvwEezVsb&_nc_gid=7ZWrpgL6jR0tGPGPYo5DQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDgaaLt_cnGrMsDEGat7nzVAtGCcnk-Lt5ejBVASDuJg&oe=697CED84&_nc_sid=8b3546",
+        "timestamp": "2026-01-26T06:22:19.558373+00:00"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-02-03T12:32:58.523595+00:00",
+    "snapshot": {
+      "username": "therock",
+      "full_name": "Dwayne Johnson",
+      "biography": "Artist, family man, tequila sipster ~ not in that order 🤎🥃",
+      "is_private": false,
+      "is_verified": true,
+      "followers": 390895131,
+      "following": 289,
+      "posts": 8292,
+      "profile_pic_url": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QELHpfUbHMQz1b58ffzCbXviy9PBEBGPMxcCWn5cLGNKJ7JTblT_PchM30OCJwmcr4&_nc_ohc=7cVIrVKQqHUQ7kNvwEXOYnT&_nc_gid=J0ja57ghjaXelqBHqwUkIQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsPCO__dV3_qlNgLyOKHxTXLPKfXFIm9GffK5G0F5bxSg&oe=6987B1C4&_nc_sid=8b3546",
+      "last_updated": "2026-02-03T12:32:58.523595+00:00",
+      "schema": "v1",
+      "local_profile_pic": "monitoring_data/therock/profile_pic.jpg",
+      "profile_pic_downloaded": true
+    },
+    "changes": {
+      "followers": {
+        "old": 390996297,
+        "new": 390895131,
+        "timestamp": "2026-02-03T12:32:58.523595+00:00"
+      },
+      "following": {
+        "old": 288,
+        "new": 289,
+        "timestamp": "2026-02-03T12:32:58.523595+00:00"
+      },
+      "posts": {
+        "old": 8286,
+        "new": 8292,
+        "timestamp": "2026-02-03T12:32:58.523595+00:00"
+      },
+      "profile_pic_url": {
+        "old": "https://scontent-sin6-3.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QFiEs2HrXIsHisPMdlXcQ8ObZa9JuMj8HuxOI8NvIiwMIsVleK00EfwBgFrnNxJg58&_nc_ohc=H4NpRmnYhqgQ7kNvwEezVsb&_nc_gid=7ZWrpgL6jR0tGPGPYo5DQA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfoDgaaLt_cnGrMsDEGat7nzVAtGCcnk-Lt5ejBVASDuJg&oe=697CED84&_nc_sid=8b3546",
+        "new": "https://scontent-ams2-1.cdninstagram.com/v/t51.2885-19/11850309_1674349799447611_206178162_a.jpg?efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xNTAuYzIifQ&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_cat=1&_nc_oc=Q6cZ2QELHpfUbHMQz1b58ffzCbXviy9PBEBGPMxcCWn5cLGNKJ7JTblT_PchM30OCJwmcr4&_nc_ohc=7cVIrVKQqHUQ7kNvwEXOYnT&_nc_gid=J0ja57ghjaXelqBHqwUkIQ&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfsPCO__dV3_qlNgLyOKHxTXLPKfXFIm9GffK5G0F5bxSg&oe=6987B1C4&_nc_sid=8b3546",
+        "timestamp": "2026-02-03T12:32:58.523595+00:00"
+      }
+    }
+  }
+]
